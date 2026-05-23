@@ -1,0 +1,38 @@
+export interface Project {
+  id: string;
+  title: string;
+  subtitle: string;
+  description: string;
+  longDescription: string;
+  techStack: string[];
+  category: 'all' | 'website' | 'app' | 'uiux';
+  image: string;
+  demoUrl: string;
+  githubUrl: string;
+  featured: boolean;
+  metrics?: string[];
+}
+
+export interface Skill {
+  name: string;
+  category: 'frontend' | 'design' | 'tools';
+  iconName: string; // Used to dynamic map Lucide icons
+  color: string; // CSS custom glow hover color
+}
+
+export interface Service {
+  id: string;
+  title: string;
+  description: string;
+  iconName: string;
+  features: string[];
+  gradient: string;
+}
+
+export interface TimelineStep {
+  number: string;
+  title: string;
+  description: string;
+  iconName: string;
+  details: string[];
+}

@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #a98aff;
+  --color-dark-bg: #222222;
+  --color-slate-bg: #2b2b2c;
+  --color-gray-800: #2B2B2C;
+  
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --animate-pulse-glow: pulse-glow 4s infinite ease-in-out;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-grid-scroll: grid-scroll 20s linear infinite;
+  
+  @keyframes pulse-glow {
+    0%, 100% {
+      opacity: 0.6;
+      filter: drop-shadow(0 0 5px rgba(169, 138, 255, 0.4));
+    }
+    50% {
+      opacity: 1;
+      filter: drop-shadow(0 0 25px rgba(169, 138, 255, 0.8));
+    }
+  }
+  
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px) rotate(0deg);
+    }
+    50% {
+      transform: translateY(-15px) rotate(1deg);
+    }
+  }
+
+  @keyframes grid-scroll {
+    0% {
+      background-position: 0 0;
+    }
+    100% {
+      background-position: 0 40px;
+    }
+  }
+}
+
+/* Custom utilities */
+@layer utilities {
+  .neon-shadow {
+    box-shadow: 0 0 20px rgba(169, 138, 255, 0.25);
+  }
+  
+  .neon-glow-btn {
+    box-shadow: 0 0 15px rgba(169, 138, 255, 0.4);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  
+  .neon-glow-btn:hover {
+    box-shadow: 0 0 25px rgba(169, 138, 255, 0.8);
+  }
+
+  .text-neon-glow {
+    text-shadow: 0 0 10px rgba(169, 138, 255, 0.6);
+  }
+
+  .text-neon-glow-strong {
+    text-shadow: 0 0 20px rgba(169, 138, 255, 0.9), 0 0 40px rgba(169, 138, 255, 0.4);
+  }
+
+  .glass-panel {
+    background: rgba(43, 43, 44, 0.5);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(169, 138, 255, 0.12);
+  }
+
+  .glass-panel-heavy {
+    background: rgba(34, 34, 34, 0.8);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(169, 138, 255, 0.2);
+  }
+
+  .glass-card {
+    background: linear-gradient(135deg, rgba(43, 43, 44, 0.6) 0%, rgba(34, 34, 34, 0.8) 100%);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(169, 138, 255, 0.08);
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .glass-card:hover {
+    border-color: rgba(169, 138, 255, 0.35);
+    box-shadow: 0 10px 30px -10px rgba(169, 138, 255, 0.15), 0 0 15px rgba(169, 138, 255, 0.1);
+  }
+
+  .perspective-container {
+    perspective: 800px;
+    perspective-origin: 50% 30%;
+  }
+
+  .perspective-grid {
+    background-image: 
+      linear-gradient(to right, rgba(169, 138, 255, 0.15) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(169, 138, 255, 0.15) 1px, transparent 1px);
+    background-size: 40px 40px;
+    transform: rotateX(65deg) scale(2);
+    transform-origin: center top;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #222222;
+  color: #e2e2e5;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar for Awwwards Aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #222222;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b2b2c;
+  border-radius: 10px;
+  border: 1px solid rgba(169, 138, 255, 0.1);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a98aff;
+}
+
+/* Custom selections */
+::selection {
+  background: rgba(169, 138, 255, 0.3);
+  color: #ffffff;
+}
