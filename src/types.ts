@@ -36,3 +36,9 @@ export interface TimelineStep {
   iconName: string;
   details: string[];
 }
+
+export interface Icons {
+  width?: number;
+  height?: number;
+  fill: string;
+}

@@ -2,17 +2,18 @@ import { Project, Skill, Service, TimelineStep } from './types';
 
 // Skill definition with custom neon colors
 export const SKILLS: Skill[] = [
-  { name: 'HTML5', category: 'frontend', iconName: 'FileCode2', color: '#e34f26' },
-  { name: 'CSS3', category: 'frontend', iconName: 'Css3', color: '#1572b6' }, // fallback mapped in UI
-  { name: 'JavaScript', category: 'frontend', iconName: 'FileCode', color: '#f7df1e' },
-  { name: 'TypeScript', category: 'frontend', iconName: 'Codepen', color: '#3178c6' },
-  { name: 'React', category: 'frontend', iconName: 'Atom', color: '#61dafb' },
-  { name: 'Next.js', category: 'frontend', iconName: 'Layers', color: '#a98aff' },
-  { name: 'Tailwind CSS', category: 'frontend', iconName: 'Wind', color: '#06b6d4' },
-  { name: 'Sass', category: 'frontend', iconName: 'Palette', color: '#cc6699' },
-  { name: 'Git', category: 'tools', iconName: 'GitBranch', color: '#f05032' },
+  { name: 'HTML5', category: 'frontend', iconName: 'HTML', color: '#e34f26' },
+  { name: 'CSS3', category: 'frontend', iconName: 'CSS', color: '#264de4' },
+  { name: 'JavaScript', category: 'frontend', iconName: 'JS', color: '#f0db4f' },
+  { name: 'TypeScript', category: 'frontend', iconName: 'TS', color: '#3178c6' },
+  { name: 'React', category: 'frontend', iconName: 'React', color: '#61dafb' },
+  { name: 'React Native', category: 'frontend', iconName: 'Native', color: '#61dafb' },
+  { name: 'Sass', category: 'frontend', iconName: 'Sass', color: '#cc6699' },
+  { name: 'Laravel', category: 'frontend', iconName: 'Laravel', color: '#ff2d20' },
+  { name: 'MySQL', category: 'frontend', iconName: 'Mysql', color: '#00758f' },
   { name: 'Figma', category: 'design', iconName: 'Figma', color: '#f24e1e' },
-  { name: 'VS Code', category: 'tools', iconName: 'Binary', color: '#007acc' },
+  { name: 'Discord', category: 'tools', iconName: 'Discord', color: '#7289da' },
+
 ];
 
 export const PROJECTS_EN: Project[] = [

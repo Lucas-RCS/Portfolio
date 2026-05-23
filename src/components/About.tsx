@@ -10,7 +10,11 @@ import {
   Mail,
   Calendar,
 } from "lucide-react";
+
 import { TRANSLATIONS } from "../data";
+
+import moment from "moment";
+
 import lucas from "../assets/images/lucas_ribeiro.png";
 import resume from "/documents/Lucas_Ribeiro_Resume.pdf";
 
@@ -23,10 +27,12 @@ export default function About({ lang }: AboutProps) {
 
   const tagIcons = [Zap, UserCheck, Code, LineChart];
 
+  const age = moment().diff(moment("20020831", "YYYYMMDD"), "years");
+
   return (
     <section
       id="about"
-      className="w-full py-16 px-4 md:px-8 max-w-7xl mx-auto relative overflow-hidden"
+      className="w-full py-24 px-4 md:px-8 max-w-7xl mx-auto relative overflow-hidden"
     >
       {/* Huge Oversized Background Text (Awwwards Style) */}
       <div className="absolute right-0 top-1/2 -translate-y-1/2 select-none pointer-events-none opacity-[0.02] font-display font-extrabold text-[12rem] md:text-[20rem] tracking-widest text-[#a98aff]">
@@ -98,7 +104,8 @@ export default function About({ lang }: AboutProps) {
           {/* Brief info dashboard card */}
           <div className="w-full max-w-sm mt-8 p-6 rounded-2xl glass-card text-left">
             <h3 className="text-base font-display font-medium text-white mb-4 border-b border-brand/10 pb-2">
-              Lucas Ribeiro Candido da Silva
+              Lucas Ribeiro C. da Silva, {age}{" "}
+              {lang === "EN" ? "years old" : "anos"}
             </h3>
             <div className="space-y-3 font-sans text-xs md:text-sm text-gray-400">
               <div className="flex items-center gap-3">
