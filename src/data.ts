@@ -533,7 +533,7 @@ export const TRANSLATIONS = {
       formEmail: "Email Address",
       formMsg: "Message",
       formSend: "Send Message",
-      formSending: "Sending magic...",
+      formSending: "Sending email...",
       formSuccess:
         "Thank you! Your message was sent successfully. Lucas will get in touch shortly.",
       callBtn: "Schedule a Call",
@@ -611,7 +611,7 @@ export const TRANSLATIONS = {
       formEmail: "Seu E-mail",
       formMsg: "Mensagem",
       formSend: "Enviar mensagem",
-      formSending: "Enviando magia...",
+      formSending: "Enviando e-mail...",
       formSuccess:
         "Obrigado! Sua mensagem foi recebida com sucesso. Retornarei muito em breve!",
       callBtn: "Agendar uma call",

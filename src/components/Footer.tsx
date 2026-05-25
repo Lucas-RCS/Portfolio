@@ -1,5 +1,4 @@
-import React from "react";
-import { Github, Linkedin, Instagram, Mail, ArrowUp } from "lucide-react";
+import { Github, Linkedin, Mail, ArrowUp } from "lucide-react";
 import logo from "../assets/images/logos/Logo-Fill-Primary.svg";
 
 interface FooterProps {
@@ -38,14 +37,14 @@ export default function Footer({ lang, onAdminOpen }: FooterProps) {
 
           <p className="text-xs text-gray-500 font-sans max-w-xs leading-relaxed">
             {lang === "EN"
-              ? "Designing and building next-generation digital interfaces, pixel-perfect products, and modular design systems."
-              : "Projetando e desenvolvendo interfaces digitais da próxima geração, produtos altamente polidos e sistemas de design modulares."}
+              ? "Developing modern websites, applications, and digital experiences with a focus on performance, usability, and clean design."
+              : "Desenvolvendo sites, aplicações e experiências digitais modernas com foco em performance, usabilidade e design limpo."}
           </p>
 
           {/* Social Icons row */}
           <div className="flex items-center gap-4">
             <a
-              href="https://github.com"
+              href="https://github.com/Lucas-RCS"
               target="_blank"
               rel="noreferrer"
               className="p-2 bg-slate-bg/30 text-gray-400 hover:text-brand hover:border-brand/40 border border-white/5 rounded-full transition-all"
@@ -55,7 +54,7 @@ export default function Footer({ lang, onAdminOpen }: FooterProps) {
               <Github className="w-4 h-4" />
             </a>
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/lucas-ribeiro-261790242"
               target="_blank"
               rel="noreferrer"
               className="p-2 bg-slate-bg/30 text-gray-400 hover:text-brand hover:border-brand/40 border border-white/5 rounded-full transition-all"
@@ -64,18 +63,9 @@ export default function Footer({ lang, onAdminOpen }: FooterProps) {
             >
               <Linkedin className="w-4 h-4" />
             </a>
+
             <a
-              href="https://instagram.com"
-              target="_blank"
-              rel="noreferrer"
-              className="p-2 bg-slate-bg/30 text-gray-400 hover:text-brand hover:border-brand/40 border border-white/5 rounded-full transition-all"
-              id="social-instagram"
-              aria-label="Instagram Profile"
-            >
-              <Instagram className="w-4 h-4" />
-            </a>
-            <a
-              href="mailto:contato@lucasribeiro.dev"
+              href="mailto:lucasribeirosilva.dev@gmail.com"
               className="p-2 bg-slate-bg/30 text-gray-400 hover:text-brand hover:border-brand/40 border border-white/5 rounded-full transition-all"
               id="social-mail"
               aria-label="Direct Mail"
@@ -165,7 +155,7 @@ export default function Footer({ lang, onAdminOpen }: FooterProps) {
                 href="#services"
                 className="hover:text-brand transition-colors"
               >
-                {lang === "EN" ? "Consulting" : "Consultoria"}
+                OctaSystem
               </a>
             </li>
           </ul>
@@ -178,15 +168,6 @@ export default function Footer({ lang, onAdminOpen }: FooterProps) {
             <span className="text-brand block font-bold">
               V3.0.26 // Production
             </span>
-
-            {/* <button 
-              onClick={onAdminOpen}
-              className="mt-3 text-[9px] hover:text-brand text-gray-500 transition-colors font-mono uppercase tracking-widest flex items-center gap-1.5 cursor-pointer ml-auto-md"
-              title="Identity authentication console"
-            >
-              <Lock className="w-3 h-3 text-brand" />
-              <span>{lang === 'EN' ? 'Owner Lounge' : 'Terminal Privado'}</span>
-            </button> */}
           </div>
 
           <button
