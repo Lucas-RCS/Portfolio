@@ -235,26 +235,26 @@ export const SERVICES_EN: Service[] = [
     id: "uiux",
     title: "UI/UX Design",
     description:
-      "Intuitive user wireframes and digital designs crafted to perfectly blend fluid microinteractions with conversion rate optimizations.",
+      "Design of intuitive interfaces and immersive digital experiences focused on usability, visual consistency, and meaningful interactions between brands and users.",
     iconName: "Compass",
     features: [
-      "High-fidelity interactive prototype development",
-      "Rigorous design system construction",
-      "User testing and visual surveys",
+      "High-fidelity prototypes focused on modern user experiences",
+      "Smart information architecture and user flow mapping",
+      "Usability analysis and heuristic testing for interface optimization",
     ],
     gradient: "from-[#F472B6]/10 to-[#F472B6]/20",
     color: "#F472B6",
   },
   {
     id: "frontend",
-    title: "Front-end Development",
+    title: "Web Development",
     description:
-      "Pixel-perfect UI translation to reactive React & TypeScript, targeting impeccable lighthouse performance benchmarks and visual accessibility.",
+      "Creation of modern platforms, websites, and web applications focused on performance, user experience, responsiveness, and high-impact fluid interfaces.",
     iconName: "Code",
     features: [
-      "Modern single-page and server-side applications",
-      "Custom Framer Motion cinematic interactions",
-      "W3C compliant clean semantical codebases",
+      "Modern applications built with React, Next.js, and TypeScript",
+      "Advanced animations and interactive experiences using Framer Motion",
+      "Scalable architecture optimized for SEO, semantics, and performance",
     ],
     gradient: "from-[#5eead4]/10 to-[#5eead4]/20",
     color: "#5eead4",
@@ -277,7 +277,7 @@ export const SERVICES_EN: Service[] = [
     id: "octasystem",
     title: "OctaSystem",
     description:
-      "Custom software development, web platforms, mobile applications, and smart integrations designed for companies seeking scalability, performance, and digital innovation.",
+      "Structured construction of scalable visual and modular components to seamlessly unify design and engineering teams.",
     iconName: "OctaSystem",
     features: [
       "Custom web and mobile application development",
@@ -294,12 +294,12 @@ export const SERVICES_PT: Service[] = [
     id: "uiux",
     title: "UI/UX Design",
     description:
-      "Interfaces intuitivas e experiências digitais interativas que conectam de forma elegante marcas de sucesso e seus consumidores.",
+      "Design de interfaces intuitivas e experiências digitais imersivas, com foco em usabilidade, consistência visual e interações que conectam marcas e usuários.",
     iconName: "Compass",
     features: [
-      "Prontidão de protótipos de alta fidelidade",
-      "Arquitetura de informação inteligente",
-      "Mapeamento de testes heurísticos de usabilidade",
+      "Protótipos de alta fidelidade voltados para experiências modernas",
+      "Arquitetura de informação inteligente e mapeamento de fluxos",
+      "Análises de usabilidade e testes heurísticos para otimização de interfaces",
     ],
     gradient: "from-[#F472B6]/10 to-[#F472B6]/20",
     color: "#F472B6",
@@ -308,12 +308,12 @@ export const SERVICES_PT: Service[] = [
     id: "frontend",
     title: "Desenvolvimento Web",
     description:
-      "Sites e aplicações web modernas e responsivas, otimizadas para carregamento recorde no Lighthouse e rica fluidez nas animações.",
+      "Criação de plataformas, sites e aplicações web modernas com foco em performance, experiência do usuário, responsividade e interfaces fluidas de alto impacto visual.",
     iconName: "Code",
     features: [
-      "Desenvolvimento ágil com React & Next.js",
-      "Framer Motion para animações cinemáticas",
-      "Estruturação semântica limpa e sustentável",
+      "Aplicações modernas com React, Vite.js e TypeScript",
+      "Animações avançadas e experiências interativas com Framer Motion",
+      "Arquitetura escalável, semântica e otimizada para SEO e performance",
     ],
     gradient: "from-[#5eead4]/10 to-[#5eead4]/20",
     color: "#5eead4",
@@ -322,7 +322,7 @@ export const SERVICES_PT: Service[] = [
     id: "designsystems",
     title: "Sistemas de Design",
     description:
-      "Construção estruturada de tokens visuais e componentes modulares escaláveis para unificar perfeitamente equipes de design e engenharia.",
+      "Construção estruturada de componentes visuais e modulares escaláveis para unificar perfeitamente equipes de design e engenharia.",
     iconName: "Layers",
     features: [
       "Fundamentos atômicos mapeados do Figma ao React",

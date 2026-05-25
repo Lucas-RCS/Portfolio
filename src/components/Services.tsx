@@ -69,15 +69,16 @@ export default function Services({ lang }: ServicesProps) {
               transition={{ duration: 0.6, delay: idx * 0.15 }}
               whileHover={{
                 y: -8,
-                boxShadow: `0 0px 30px ${service.color}15`,
+                scale: 1.01,
+                boxShadow: "none",
                 borderColor: `${service.color}33`,
               }}
-              className={`p-8 rounded-3xl glass-card relative overflow-hidden flex flex-col justify-between text-left`}
+              className={`group p-8 rounded-3xl glass-card relative overflow-hidden flex flex-col justify-between text-left`}
               id={`service-card-${service.id}`}
             >
               {/* Neon corner background accent glow */}
               <div
-                className={`absolute top-0 right-0 w-44 h-44 bg-gradient-to-br ${service.gradient} rounded-full filter blur-[50px] opacity-70 group-hover:opacity-100 transition-opacity pointer-events-none`}
+                className={`absolute top-0 right-0 w-44 h-44 bg-gradient-to-br ${service.gradient} rounded-full blur-3xl opacity-70 group-hover:opacity-100 transition-opacity pointer-events-none`}
               />
 
               <div>
@@ -93,7 +94,14 @@ export default function Services({ lang }: ServicesProps) {
                   >
                     <IconComponent className="w-6 h-6" />
                   </div>
-                  <h3 className="text-xl md:text-2xl font-display font-medium text-white tracking-tight group-hover:text-brand transition-colors">
+                  <h3
+                    className={`text-xl md:text-2xl font-display font-medium text-white tracking-tight group-hover:text-brand transition-colors`}
+                    style={
+                      {
+                        "--color-brand": service.color,
+                      } as React.CSSProperties
+                    }
+                  >
                     {service.title}
                   </h3>
                 </div>
