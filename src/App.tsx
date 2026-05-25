@@ -68,6 +68,7 @@ export default function App() {
       "skills",
       "services",
       "projects",
+      "experience",
       "contact",
     ];
     const observerOptions = {

@@ -232,20 +232,6 @@ export const PROJECTS_PT: Project[] = [
 
 export const SERVICES_EN: Service[] = [
   {
-    id: "uiux",
-    title: "UI/UX Design",
-    description:
-      "Design of intuitive interfaces and immersive digital experiences focused on usability, visual consistency, and meaningful interactions between brands and users.",
-    iconName: "Compass",
-    features: [
-      "High-fidelity prototypes focused on modern user experiences",
-      "Smart information architecture and user flow mapping",
-      "Usability analysis and heuristic testing for interface optimization",
-    ],
-    gradient: "from-[#F472B6]/10 to-[#F472B6]/20",
-    color: "#F472B6",
-  },
-  {
     id: "frontend",
     title: "Web Development",
     description:
@@ -258,6 +244,20 @@ export const SERVICES_EN: Service[] = [
     ],
     gradient: "from-[#5eead4]/10 to-[#5eead4]/20",
     color: "#5eead4",
+  },
+  {
+    id: "uiux",
+    title: "UI/UX Design",
+    description:
+      "Design of intuitive interfaces and immersive digital experiences focused on usability, visual consistency, and meaningful interactions between brands and users.",
+    iconName: "Compass",
+    features: [
+      "High-fidelity prototypes focused on modern user experiences",
+      "Smart information architecture and user flow mapping",
+      "Usability analysis and heuristic testing for interface optimization",
+    ],
+    gradient: "from-[#F472B6]/10 to-[#F472B6]/20",
+    color: "#F472B6",
   },
   {
     id: "designsystems",
@@ -277,7 +277,7 @@ export const SERVICES_EN: Service[] = [
     id: "octasystem",
     title: "OctaSystem",
     description:
-      "Structured construction of scalable visual and modular components to seamlessly unify design and engineering teams.",
+      "Responsible for developing on-demand systems, web platforms, mobile applications, and smart integrations for companies seeking scalability, performance, and digital innovation.",
     iconName: "OctaSystem",
     features: [
       "Custom web and mobile application development",
@@ -291,20 +291,6 @@ export const SERVICES_EN: Service[] = [
 
 export const SERVICES_PT: Service[] = [
   {
-    id: "uiux",
-    title: "UI/UX Design",
-    description:
-      "Design de interfaces intuitivas e experiências digitais imersivas, com foco em usabilidade, consistência visual e interações que conectam marcas e usuários.",
-    iconName: "Compass",
-    features: [
-      "Protótipos de alta fidelidade voltados para experiências modernas",
-      "Arquitetura de informação inteligente e mapeamento de fluxos",
-      "Análises de usabilidade e testes heurísticos para otimização de interfaces",
-    ],
-    gradient: "from-[#F472B6]/10 to-[#F472B6]/20",
-    color: "#F472B6",
-  },
-  {
     id: "frontend",
     title: "Desenvolvimento Web",
     description:
@@ -317,6 +303,20 @@ export const SERVICES_PT: Service[] = [
     ],
     gradient: "from-[#5eead4]/10 to-[#5eead4]/20",
     color: "#5eead4",
+  },
+  {
+    id: "uiux",
+    title: "UI/UX Design",
+    description:
+      "Design de interfaces intuitivas e experiências digitais imersivas, com foco em usabilidade, consistência visual e interações que conectam marcas e usuários.",
+    iconName: "Compass",
+    features: [
+      "Protótipos de alta fidelidade voltados para experiências modernas",
+      "Arquitetura de informação inteligente e mapeamento de fluxos",
+      "Análises de usabilidade e testes heurísticos para otimização de interfaces",
+    ],
+    gradient: "from-[#F472B6]/10 to-[#F472B6]/20",
+    color: "#F472B6",
   },
   {
     id: "designsystems",
@@ -336,7 +336,7 @@ export const SERVICES_PT: Service[] = [
     id: "octasystem",
     title: "OctaSystem",
     description:
-      "Desenvolvimento de sistemas sob demanda, plataformas web, aplicações mobile e integrações inteligentes para empresas que buscam escalabilidade, performance e inovação digital.",
+      "Responsável pelo desenvolvimento de sistemas sob demanda, plataformas web, aplicações mobile e integrações inteligentes para empresas que buscam escalabilidade, performance e inovação digital.",
     iconName: "OctaSystem",
     features: [
       "Desenvolvimento de sistemas web e mobile",
@@ -348,128 +348,66 @@ export const SERVICES_PT: Service[] = [
   },
 ];
 
-export const TIMELINE_EN: TimelineStep[] = [
+export const TIMELINE_PT: TimelineStep[] = [
   {
     number: "01",
-    title: "Discovery",
+    period: "Abr 2024 — Abr 2026",
+    company: "ERPMed",
+    role: "Desenvolvedor Front-End Jr",
     description:
-      "In-depth problem identification, stakeholder interviews, competitor benchmarking, and defining the core target audience.",
-    iconName: "Eye",
+      "Atuei como Desenvolvedor Front-End especializado em Blade e Laravel, criando interfaces intuitivas e responsivas. Conduzi todo o ciclo de desenvolvimento de um aplicativo mobile, do design à publicação na Play Store. Colaborando com a equipe de back-end para entregar soluções de alta qualidade e eficiência.",
+    iconName: "MonitorSmartphone",
     details: [
-      "User personas matching",
-      "Scope boundaries defining",
-      "Competitive audit matrices",
+      "Desenvolvimento de interfaces com Blade e Laravel",
+      "HTML, CSS e JavaScript avançado",
+      "Colaboração direta com equipe de back-end",
+      "Desenvolvimento e publicação de aplicativo mobile end-to-end",
     ],
   },
   {
     number: "02",
-    title: "Planning",
+    period: "Jun 2023 — Abr 2024",
+    company: "Plus Intelligence",
+    role: "Desenvolvedor Web Júnior",
     description:
-      "Drafting structure sitemaps, information flow architectures, technology choices, and creating visual wireframe layouts.",
-    iconName: "Map",
+      "Desenvolvimento de sistemas web com HTML, CSS, JavaScript e PHP, evoluindo para React e TypeScript na reestruturação da plataforma.",
+    iconName: "ChartArea",
     details: [
-      "Structural wireframing",
-      "Tech-stack configurations",
-      "Milestones setup mapping",
-    ],
-  },
-  {
-    number: "03",
-    title: "Design",
-    description:
-      "Creating high-fidelity interactive user interfaces, visual design guidelines, animations modeling, and validating with clients.",
-    iconName: "Feather",
-    details: [
-      "Visual layout production",
-      "Design token generation",
-      "Prototype link delivery",
-    ],
-  },
-  {
-    number: "04",
-    title: "Development",
-    description:
-      "Writing semantic React typescript modules, styling with Tailwind CSS utilities, and setting up motion states.",
-    iconName: "Cpu",
-    details: [
-      "Responsive module building",
-      "Framer motion layout loops",
-      "Type-safe state hook engines",
-    ],
-  },
-  {
-    number: "05",
-    title: "Tests & Delivery",
-    description:
-      "Carrying out cross-device visual test cycles, Lighthouse performance tuning, setting up build actions, and final launch.",
-    iconName: "Rocket",
-    details: [
-      "Lighthouse 100/100 audits",
-      "Browser compatibility trials",
-      "Production-ready handoff",
+      "Desenvolvimento com HTML, CSS, JavaScript e PHP",
+      "Migração e reestruturação da plataforma para React e TypeScript",
+      "Promovido de estagiário a desenvolvedor júnior em 8 meses",
     ],
   },
 ];
 
-export const TIMELINE_PT: TimelineStep[] = [
+export const TIMELINE_EN: TimelineStep[] = [
   {
     number: "01",
-    title: "Descoberta",
+    period: "Apr 2024 — Apr 2026",
+    company: "ERPMed",
+    role: "Frontend Developer",
     description:
-      "Entendimento detalhado e mapeamento do problema, entrevistas com stakeholders, benchmarking e definição exata do público alvo.",
-    iconName: "Eye",
+      "Worked as a Front-End Developer specialized in Blade and Laravel, building intuitive and responsive interfaces. Led the full development cycle of a mobile application, from design to publication on the Play Store. Collaborating with the back-end team to deliver high-quality, efficient solutions.",
+    iconName: "MonitorSmartphone",
     details: [
-      "Mapeamento de personas",
-      "Definição de escopo comercial",
-      "Análise de concorrentes direta",
+      "Interface development with Blade and Laravel",
+      "Advanced HTML, CSS and JavaScript",
+      "Direct collaboration with back-end team",
+      "End-to-end mobile application development and store deployment",
     ],
   },
   {
     number: "02",
-    title: "Planejamento",
+    period: "Jun 2023 — Apr 2024",
+    company: "Plus Intelligence",
+    role: "Junior Web Developer",
     description:
-      "Estruturação de sitemaps, fluxogramas de informação, definição da tecnologia de ponta e desenvolvimento de wireframes rápidos.",
-    iconName: "Map",
+      "Web systems development with HTML, CSS, JavaScript and PHP, transitioning to React and TypeScript during the platform restructuring.",
+    iconName: "ChartArea",
     details: [
-      "Arquitetura de fluxos principais",
-      "Decisões arquitetônicas de front-end",
-      "Definição de cronograma interativo",
-    ],
-  },
-  {
-    number: "03",
-    title: "Design",
-    description:
-      "Criação de interfaces de altíssimo contato visual, protótipos navegáveis, transições animadas planejadas e validação heurística.",
-    iconName: "Feather",
-    details: [
-      "Visual de alta fidelidade no Figma",
-      "Implementação de biblioteca de tokens",
-      "Aprovações rápidas de protótipos",
-    ],
-  },
-  {
-    number: "04",
-    title: "Desenvolvimento",
-    description:
-      "Escrita de código limpo com React + TypeScript e estilização rigorosa em Tailwind, garantindo modularidade de ponta.",
-    iconName: "Cpu",
-    details: [
-      "Desenvolvimento mobile-first fluido",
-      "Animações com Framer Motion",
-      "Controle com types estritos",
-    ],
-  },
-  {
-    number: "05",
-    title: "Testes & Entrega",
-    description:
-      "Testes rigorosos de responsividade, otimizações extremas de velocidade no Lighthouse, implantações CI/CD e lançamento em produção.",
-    iconName: "Rocket",
-    details: [
-      "Ajuste total de métricas Core Web Vitals",
-      "Verificações minuciosas em múltiplos browsers",
-      "Configurações de infraestrutura final",
+      "Development with HTML, CSS, JavaScript and PHP",
+      "Platform migration and restructuring to React and TypeScript",
+      "Promoted from intern to junior developer in 8 months",
     ],
   },
 ];

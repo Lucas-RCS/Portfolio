@@ -1,116 +1,158 @@
-import React, { useState } from 'react';
-import { motion } from 'motion/react';
-import { Eye, Map, Feather, Cpu, Rocket, CheckCircle2 } from 'lucide-react';
-import { TIMELINE_EN, TIMELINE_PT } from '../data';
+import React, { useState } from "react";
+import { motion } from "motion/react";
+import {
+  Briefcase,
+  ChartArea,
+  MonitorSmartphone,
+  Rocket,
+  Eye,
+  Map,
+  Feather,
+} from "lucide-react";
+import { TIMELINE_EN, TIMELINE_PT } from "../data";
+import { TimelineStep } from "../types";
+import { CheckCircle2, CalendarDays, Building2 } from "lucide-react";
 
 interface TimelineProps {
-  lang: 'EN' | 'PT';
+  lang: "EN" | "PT";
 }
 
 const iconMap: Record<string, React.ComponentType<any>> = {
-  Eye: Eye,
-  Map: Map,
-  Feather: Feather,
-  Cpu: Cpu,
-  Rocket: Rocket,
+  Briefcase,
+  ChartArea,
+  MonitorSmartphone,
+  Rocket,
+  Eye,
+  Map,
+  Feather,
 };
 
 export default function Timeline({ lang }: TimelineProps) {
-  const steps = lang === 'EN' ? TIMELINE_EN : TIMELINE_PT;
+  const steps: TimelineStep[] = lang === "EN" ? TIMELINE_EN : TIMELINE_PT;
   const [hoveredIdx, setHoveredIdx] = useState<number | null>(null);
 
   return (
-    <section id="process" className="w-full py-32 px-4 md:px-8 max-w-7xl mx-auto text-left relative overflow-hidden">
-      {/* Absolute ambient lights */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-brand/5 rounded-full filter blur-[150px] pointer-events-none" />
+    <section
+      id="experience"
+      className="w-full py-24 px-4 md:px-8 max-w-7xl mx-auto text-left relative overflow-hidden"
+    >
+      {/* Ambient light */}
+      <div className="absolute top-1/2 left-1/4 -translate-y-1/2 w-[500px] h-[300px] bg-brand/5 rounded-full filter blur-[150px] pointer-events-none" />
 
       {/* Header */}
-      <div className="mb-20 text-center">
+      <div className="mb-16">
         <span className="text-[10px] md:text-xs font-mono tracking-widest text-brand uppercase mb-3 block">
-          {lang === 'EN' ? 'REFINED WORKFLOW' : 'FLUXO DE TRABALHO'}
+          {lang === "EN" ? "WORK EXPERIENCE" : "EXPERIÊNCIA PROFISSIONAL"}
         </span>
         <h2 className="text-3xl md:text-5xl font-display font-medium text-white tracking-tight">
-          {lang === 'EN' ? 'My Engineered Process' : 'Como dou Vida a Ideias'}
+          {lang === "EN" ? "Where I've worked" : "Onde já trabalhei"}
         </h2>
-        <div className="w-12 h-1 bg-brand mx-auto mt-6 rounded-full opacity-60" />
+        <div className="w-12 h-1 bg-brand mt-6 rounded-full opacity-60" />
       </div>
 
-      {/* Horizontal / Grid Timeline Container */}
-      <div className="relative mt-16 max-w-7xl mx-auto">
-        
-        {/* Connection Line on Desktop Screen */}
-        <div className="hidden lg:block absolute top-8 left-[10%] right-[10%] h-[2px] bg-gradient-to-r from-brand/10 via-brand/60 to-brand/10 transform -translate-y-1/2 pointer-events-none z-0" />
+      {/* Vertical Timeline */}
+      <div className="relative">
+        {/* Vertical line — fades out at bottom to suggest continuation */}
+        <div className="absolute left-6 md:left-8 top-0 bottom-0 w-[2px] bg-gradient-to-b from-brand/60 via-brand/30 to-transparent pointer-events-none" />
 
-        {/* Timeline Grid (Responsive: 1 Column on Mobile -> 5 Columns on Desktop) */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 lg:gap-4 relative z-10">
+        <div className="flex flex-col gap-10">
           {steps.map((step, idx) => {
-            const IconComponent = iconMap[step.iconName] || Cpu;
+            const IconComponent = iconMap[step.iconName] || Briefcase;
             const isHovered = hoveredIdx === idx;
 
             return (
-              <div
+              <motion.div
                 key={step.number}
-                className="flex flex-col items-center"
+                initial={{ opacity: 0, x: -20 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true, margin: "-80px" }}
+                transition={{ duration: 0.5, delay: idx * 0.1 }}
+                className="flex gap-6 md:gap-10 relative"
                 onMouseEnter={() => setHoveredIdx(idx)}
                 onMouseLeave={() => setHoveredIdx(null)}
-                id={`timeline-step-${step.number}`}
               >
-                {/* 1. Step Node Bubble / Balloon badge with animation */}
-                <div className="relative flex flex-col items-center mb-6">
+                {/* Node */}
+                <div className="flex flex-col items-center shrink-0">
                   <motion.div
                     animate={{
                       scale: isHovered ? 1.15 : 1,
-                      backgroundColor: isHovered ? '#a98aff' : '#1e1d24',
-                      borderColor: isHovered ? '#ffffff' : 'rgba(169, 138, 255, 0.4)',
+                      backgroundColor: isHovered ? "#a98aff" : "#222222",
+                      borderColor: isHovered
+                        ? "#2B2B2C"
+                        : "rgba(169,138,255,0.4)",
                     }}
-                    transition={{ type: 'spring', stiffness: 400, damping: 25 }}
-                    className="w-16 h-16 rounded-full flex items-center justify-center border-2 shadow-2xl z-10 cursor-pointer text-brand"
+                    transition={{ type: "spring", stiffness: 400, damping: 25 }}
+                    className="w-12 h-12 md:w-16 md:h-16 rounded-full flex items-center justify-center border-2 shadow-xl z-10 relative"
                   >
-                    <IconComponent className={`w-6 h-6 ${isHovered ? 'text-dark-bg font-bold' : 'text-brand'}`} />
+                    <IconComponent
+                      className={`w-5 h-5 md:w-6 md:h-6 ${isHovered ? "text-dark-bg" : "text-brand"}`}
+                    />
                   </motion.div>
-
-                  {/* Ripple pulse ring on active hover */}
                   {isHovered && (
-                    <span className="absolute -inset-1.5 rounded-full border border-brand animate-ping opacity-35 pointer-events-none" />
+                    <span className="absolute top-0 left-0 w-12 h-12 md:w-16 md:h-16 rounded-full border border-brand animate-ping opacity-30 pointer-events-none" />
                   )}
-
-                  {/* Stage indicator tag floating above or below */}
-                  <span className="mt-3 text-[10px] font-mono tracking-widest text-brand font-bold bg-brand/10 px-2.5 py-0.5 rounded-md border border-brand/20">
-                    STAGE {step.number}
-                  </span>
                 </div>
 
-                {/* 2. Timeline Card content block */}
+                {/* Card */}
                 <motion.div
-                  whileHover={{ y: -6 }}
-                  transition={{ type: 'spring', stiffness: 300, damping: 25 }}
-                  className={`w-full p-6 rounded-[2rem] glass-card border transition-all flex flex-col h-full flex-grow text-left ${
+                  whileHover={{ y: -4 }}
+                  transition={{ type: "spring", stiffness: 300, damping: 25 }}
+                  className={`flex-1 mb-2 p-6 md:p-8 rounded-[1.5rem] glass-card border transition-all ${
                     isHovered
-                      ? 'border-brand/40 shadow-[0_0_20px_rgba(169,138,255,0.12)] bg-brand/[0.03]'
-                      : 'border-white/5 bg-slate-bg/[0.12]'
+                      ? "border-brand/40 shadow-[0_0_20px_rgba(169,138,255,0.10)]"
+                      : "border-white/5"
                   }`}
                 >
-                  <h3 className="text-lg font-display font-medium text-white mb-2 group-hover:text-brand transition-colors">
-                    {step.title}
+                  {/* Period + Company */}
+                  <div className="flex flex-wrap items-center gap-3 mb-4">
+                    <span className="flex items-center gap-1.5 text-[10px] font-mono text-brand bg-brand/10 border border-brand/20 px-3 py-1 rounded-full">
+                      <CalendarDays className="w-3 h-3" />
+                      {step.period}
+                    </span>
+                    <span className="flex items-center gap-1.5 text-[10px] font-mono text-gray-400 bg-white/5 border border-white/10 px-3 py-1 rounded-full">
+                      <Building2 className="w-3 h-3" />
+                      {step.company}
+                    </span>
+                  </div>
+
+                  {/* Role title */}
+                  <h3 className="text-lg md:text-xl font-display font-semibold text-white mb-2">
+                    {step.role}
                   </h3>
 
-                  <p className="text-xs text-gray-400 font-sans leading-relaxed mb-5 flex-grow">
+                  {/* Description */}
+                  <p className="text-sm text-gray-400 font-sans leading-relaxed mb-5">
                     {step.description}
                   </p>
 
-                  {/* Step detail bullets */}
+                  {/* Details */}
                   <div className="pt-4 border-t border-brand/10 space-y-2">
                     {step.details.map((detail, dIdx) => (
-                      <div key={dIdx} className="flex items-start gap-2 text-[11px] text-gray-300 font-sans">
+                      <div
+                        key={dIdx}
+                        className="flex items-start gap-2 text-xs text-gray-300 font-sans"
+                      >
                         <CheckCircle2 className="w-3.5 h-3.5 text-brand/60 shrink-0 mt-0.5" />
                         <span>{detail}</span>
                       </div>
                     ))}
                   </div>
                 </motion.div>
-              </div>
+              </motion.div>
             );
           })}
+
+          {/* Continuation indicator */}
+          <div className="flex gap-6 md:gap-10 items-center pl-3 md:pl-4 opacity-40">
+            <div className="flex flex-col items-center gap-1.5">
+              <div className="w-2 h-2 rounded-full bg-brand/50" />
+              <div className="w-1.5 h-1.5 rounded-full bg-brand/30" />
+              <div className="w-1 h-1 rounded-full bg-brand/15" />
+            </div>
+            <span className="text-xs font-mono text-gray-500">
+              {lang === "EN" ? "more coming..." : "mais por vir..."}
+            </span>
+          </div>
         </div>
       </div>
     </section>

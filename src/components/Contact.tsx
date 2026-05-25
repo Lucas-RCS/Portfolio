@@ -231,7 +231,7 @@ export default function Contact({ lang }: ContactProps) {
                       {content.formMsg}
                     </label>
                     <textarea
-                      rows={4}
+                      rows={7}
                       value={formData.message}
                       onChange={(e) => {
                         setFormData({ ...formData, message: e.target.value });

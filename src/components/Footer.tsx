@@ -113,6 +113,14 @@ export default function Footer({ lang, onAdminOpen }: FooterProps) {
               </a>
             </li>
             <li>
+              <a
+                href="#experience"
+                className="hover:text-brand transition-colors"
+              >
+                {lang === "EN" ? "Experience" : "Experiência"}
+              </a>
+            </li>
+            <li>
               <a href="#contact" className="hover:text-brand transition-colors">
                 {lang === "EN" ? "Contact" : "Contato"}
               </a>

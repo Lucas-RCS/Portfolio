@@ -1,6 +1,14 @@
-import React from "react";
 import { motion } from "motion/react";
-import { Home, User, Code, Layers, Folder, Mail, Globe } from "lucide-react";
+import {
+  Home,
+  User,
+  Code,
+  Layers,
+  Folder,
+  Mail,
+  Globe,
+  Waypoints,
+} from "lucide-react";
 
 interface NavbarProps {
   lang: "EN" | "PT";
@@ -9,12 +17,7 @@ interface NavbarProps {
   onAdminOpen: () => void;
 }
 
-export default function Navbar({
-  lang,
-  setLang,
-  activeSection,
-  onAdminOpen,
-}: NavbarProps) {
+export default function Navbar({ lang, setLang, activeSection }: NavbarProps) {
   const menuItems = [
     { id: "hero", label: lang === "EN" ? "Home" : "Início", icon: Home },
     { id: "about", label: lang === "EN" ? "About" : "Sobre", icon: User },
@@ -32,6 +35,11 @@ export default function Navbar({
       id: "projects",
       label: lang === "EN" ? "Projects" : "Projetos",
       icon: Folder,
+    },
+    {
+      id: "experience",
+      label: lang === "EN" ? "Experience" : "Experiência",
+      icon: Waypoints,
     },
     { id: "contact", label: lang === "EN" ? "Contact" : "Contato", icon: Mail },
   ];
@@ -77,7 +85,7 @@ export default function Navbar({
         className="fixed right-6 top-1/2 -translate-y-1/2 z-50 hidden md:block"
         id="floating-navbar"
       >
-        <div className="flex flex-col gap-4 items-center p-3 rounded-full glass-panel-heavy border border-brand/20 shadow-lg">
+        <div className="flex flex-col gap-3 items-center p-3 rounded-full glass-panel-heavy border border-brand/20 shadow-lg">
           {menuItems.map((item) => {
             const Icon = item.icon;
             const isActive = activeSection === item.id;

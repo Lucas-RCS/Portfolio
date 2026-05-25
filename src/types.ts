@@ -32,7 +32,9 @@ export interface Service {
 
 export interface TimelineStep {
   number: string;
-  title: string;
+  period: string;
+  company: string;
+  role: string;
   description: string;
   iconName: string;
   details: string[];
