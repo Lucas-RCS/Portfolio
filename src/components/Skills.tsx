@@ -14,6 +14,13 @@ import {
   React as ReactIcon,
   Sass,
   Ts,
+  Vite,
+  VScode,
+  Bootstrap,
+  Tailwind,
+  Github,
+  ClickUp,
+  Default,
 } from "../assets/images/icons/Icons";
 
 import { SKILLS } from "../data";
@@ -35,6 +42,13 @@ const iconMap: Record<string, React.ComponentType<any>> = {
   React: ReactIcon,
   Sass: Sass,
   TS: Ts,
+  Vite: Vite,
+  VScode: VScode,
+  Bootstrap: Bootstrap,
+  Tailwind: Tailwind,
+  Github: Github,
+  ClickUp: ClickUp,
+  Default: Default,
 };
 
 export default function Skills({ lang }: SkillsProps) {
@@ -101,7 +115,6 @@ export default function Skills({ lang }: SkillsProps) {
                   className="transition-transform group-hover:scale-110 duration-300"
                   style={{ color: skill.color }}
                 >
-                  {/* Substituir pra ser com componente de IMAGEM, preferencia SGV, configurar os SVG para receber a cor em fill */}
                   <IconComponent fill={skill.color} />
                 </div>
               </div>

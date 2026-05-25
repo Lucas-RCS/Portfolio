@@ -5,7 +5,7 @@ export interface Project {
   description: string;
   longDescription: string;
   techStack: string[];
-  category: 'all' | 'website' | 'app' | 'uiux';
+  category: "all" | "website" | "app" | "uiux";
   image: string;
   demoUrl: string;
   githubUrl: string;
@@ -15,7 +15,7 @@ export interface Project {
 
 export interface Skill {
   name: string;
-  category: 'frontend' | 'design' | 'tools';
+  category: "frontend" | "design" | "tools" | "database" | "";
   iconName: string; // Used to dynamic map Lucide icons
   color: string; // CSS custom glow hover color
 }
@@ -27,6 +27,7 @@ export interface Service {
   iconName: string;
   features: string[];
   gradient: string;
+  color: string;
 }
 
 export interface TimelineStep {
