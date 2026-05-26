@@ -55,13 +55,13 @@ export const SKILLS: Skill[] = [
 export const PROJECTS_EN: Project[] = [
   {
     id: "solutionpets",
-    title: "SolutionPets",
+    title: "Solution Pets",
     subtitle: "Mobile App & IoT",
     description:
       "Mobile application integrated with a smart automatic pet feeder powered by ESP32, enabling remote feeding management through automation and real-time monitoring.",
 
     longDescription:
-      "SolutionPets was a graduation project focused on building an intelligent pet feeding automation system. The project integrates a mobile application developed with React Native and a physical prototype powered by ESP32, allowing remote schedule control, feeding monitoring, food stock management, and real-time communication through a Node.js API.",
+      "Solution Pets was a graduation project focused on building an intelligent pet feeding automation system. The project integrates a mobile application developed with React Native and a physical prototype powered by ESP32, allowing remote schedule control, feeding monitoring, food stock management, and real-time communication through a Node.js API.",
 
     techStack: [
       "React Native",
@@ -74,7 +74,7 @@ export const PROJECTS_EN: Project[] = [
     category: "development",
     image: "/src/assets/images/soluction_pets.jpg",
     demoUrl: "#",
-    githubUrl: "https://github.com/Lucas-RCS/SolutionPets",
+    githubUrl: "https://github.com/Lucas-RCS/Solution Pets",
     featured: true,
     metrics: [
       "Full integration between mobile application and IoT hardware",
@@ -231,12 +231,12 @@ export const PROJECTS_EN: Project[] = [
 export const PROJECTS_PT: Project[] = [
   {
     id: "solutionpets",
-    title: "SolutionPets",
+    title: "Solution Pets",
     subtitle: "Aplicativo Mobile & IoT",
     description:
       "Aplicativo mobile integrado a um alimentador automático inteligente desenvolvido com ESP32, permitindo o gerenciamento remoto da alimentação de pets através de automação e monitoramento em tempo real.",
     longDescription:
-      "SolutionPets foi um projeto de Trabalho de Graduação focado na criação de um sistema inteligente para automação alimentar de animais de estimação. O projeto integra um aplicativo mobile desenvolvido em React Native com um protótipo físico baseado em ESP32, permitindo controle remoto de horários, monitoramento de alimentação, gerenciamento de estoque de ração e comunicação em tempo real através de uma API Node.js.",
+      "Solution Pets foi um projeto de Trabalho de Graduação focado na criação de um sistema inteligente para automação alimentar de animais de estimação. O projeto integra um aplicativo mobile desenvolvido em React Native com um protótipo físico baseado em ESP32, permitindo controle remoto de horários, monitoramento de alimentação, gerenciamento de estoque de ração e comunicação em tempo real através de uma API Node.js.",
     techStack: [
       "React Native",
       "TypeScript",
@@ -248,7 +248,7 @@ export const PROJECTS_PT: Project[] = [
     category: "development",
     image: "/src/assets/images/soluction_pets.jpg",
     demoUrl: "#",
-    githubUrl: "https://github.com/Lucas-RCS/SolutionPets",
+    githubUrl: "https://github.com/Lucas-RCS/Solution Pets",
     featured: true,
     metrics: [
       "Integração completa entre app mobile e hardware IoT",
