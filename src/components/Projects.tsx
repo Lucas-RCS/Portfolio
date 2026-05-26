@@ -11,7 +11,7 @@ interface ProjectsProps {
 
 export default function Projects({ lang, projects }: ProjectsProps) {
   const [activeFilter, setActiveFilter] = useState<
-    "all" | "website" | "app" | "uiux"
+    "all" | "development" | "uiux"
   >("all");
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
 
@@ -19,8 +19,7 @@ export default function Projects({ lang, projects }: ProjectsProps) {
 
   const filters = [
     { id: "all", label: content.filterAll },
-    { id: "website", label: content.filterWebsites },
-    { id: "app", label: content.filterApps },
+    { id: "development", label: content.filterDevelopment },
     { id: "uiux", label: content.filterUIUX },
   ] as const;
 
@@ -235,7 +234,9 @@ export default function Projects({ lang, projects }: ProjectsProps) {
                       selectedProject.metrics.length > 0 && (
                         <div className="mb-6 p-4 bg-brand/5 rounded-2xl border border-brand/10">
                           <span className="text-[9px] font-mono tracking-widest uppercase text-brand mb-2 block font-bold">
-                            Key Performance Indicators
+                            {lang === "EN"
+                              ? "Core Features"
+                              : "Principais Funcionalidades"}
                           </span>
                           <div className="space-y-1.5">
                             {selectedProject.metrics.map((metric, mIdx) => (

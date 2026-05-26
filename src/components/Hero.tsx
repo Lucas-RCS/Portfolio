@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { motion, useMotionValue, useSpring, useTransform } from "motion/react";
 import { ArrowUpRight, Award, Briefcase, ChevronRight } from "lucide-react";
 import { TRANSLATIONS } from "../data";
-import logo from "../assets/images/logos/Logo-Duotone-Primary.svg";
+import logo from "../assets/logos/Logo-Duotone-Primary.svg";
 
 interface HeroProps {
   lang: "EN" | "PT";
@@ -184,7 +184,7 @@ export default function Hero({ lang, onViewProjects, onContact }: HeroProps) {
               </div>
               <div>
                 <div className="text-2xl sm:text-3xl font-display font-bold text-white tracking-tight">
-                  5+
+                  4+
                 </div>
                 <div className="text-xs text-gray-400 font-sans">
                   {content.metricsCompleted}

@@ -1,5 +1,5 @@
 import { Github, Linkedin, Mail, ArrowUp } from "lucide-react";
-import logo from "../assets/images/logos/Logo-Fill-Primary.svg";
+import logo from "../assets/logos/Logo-Fill-Primary.svg";
 
 interface FooterProps {
   lang: "EN" | "PT";

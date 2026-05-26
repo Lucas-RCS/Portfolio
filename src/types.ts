@@ -5,7 +5,7 @@ export interface Project {
   description: string;
   longDescription: string;
   techStack: string[];
-  category: "all" | "website" | "app" | "uiux";
+  category: "all" | "development" | "uiux";
   image: string;
   demoUrl: string;
   githubUrl: string;
