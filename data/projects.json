@@ -5,7 +5,7 @@
       "title": "Solution Pets",
       "subtitle": "Mobile App & IoT",
       "description": "Mobile application integrated with a smart automatic pet feeder powered by ESP32, enabling remote feeding management through automation and real-time monitoring.",
-      "longDescription": "SolutionPets was a graduation project focused on building an intelligent pet feeding automation system. The project integrates a mobile application developed with React Native and a physical prototype powered by ESP32, allowing remote schedule control, feeding monitoring, food stock management, and real-time communication through a Node.js API.",
+      "longDescription": "Solution Pets was a graduation project focused on building an intelligent pet feeding automation system. The project integrates a mobile application developed with React Native and a physical prototype powered by ESP32, allowing remote schedule control, feeding monitoring, food stock management, and real-time communication through a Node.js API.",
       "techStack": [
         "React Native",
         "TypeScript",
@@ -17,7 +17,7 @@
       "category": "development",
       "image": "/src/assets/images/soluction_pets.jpg",
       "demoUrl": "#",
-      "githubUrl": "https://github.com/Lucas-RCS/SolutionPets",
+      "githubUrl": "https://github.com/Lucas-RCS/Solution Pets",
       "featured": true,
       "metrics": [
         "Full integration between mobile application and IoT hardware",
@@ -64,7 +64,7 @@
       "image": "/src/assets/images/project_ultron.jpg",
       "demoUrl": "#",
       "githubUrl": "https://github.com/Lucas-RCS/Project_Ultron",
-      "featured": false,
+      "featured": true,
       "metrics": [
         "Simulation of search algorithms using hexagonal grids",
         "Intelligent route calculation between multiple points",
@@ -173,7 +173,7 @@
       "title": "Solution Pets",
       "subtitle": "Aplicativo Mobile & IoT",
       "description": "Aplicativo mobile integrado a um alimentador automático inteligente desenvolvido com ESP32, permitindo o gerenciamento remoto da alimentação de pets através de automação e monitoramento em tempo real.",
-      "longDescription": "SolutionPets foi um projeto de Trabalho de Graduação focado na criação de um sistema inteligente para automação alimentar de animais de estimação. O projeto integra um aplicativo mobile desenvolvido em React Native com um protótipo físico baseado em ESP32, permitindo controle remoto de horários, monitoramento de alimentação, gerenciamento de estoque de ração e comunicação em tempo real através de uma API Node.js.",
+      "longDescription": "Solution Pets foi um projeto de Trabalho de Graduação focado na criação de um sistema inteligente para automação alimentar de animais de estimação. O projeto integra um aplicativo mobile desenvolvido em React Native com um protótipo físico baseado em ESP32, permitindo controle remoto de horários, monitoramento de alimentação, gerenciamento de estoque de ração e comunicação em tempo real através de uma API Node.js.",
       "techStack": [
         "React Native",
         "TypeScript",
@@ -185,7 +185,7 @@
       "category": "development",
       "image": "/src/assets/images/soluction_pets.jpg",
       "demoUrl": "#",
-      "githubUrl": "https://github.com/Lucas-RCS/SolutionPets",
+      "githubUrl": "https://github.com/Lucas-RCS/Solution Pets",
       "featured": true,
       "metrics": [
         "Integração completa entre app mobile e hardware IoT",
@@ -225,14 +225,14 @@
       "longDescription": "Projeto Ultron v1 foi um projeto acadêmico voltado ao estudo de Inteligência Artificial e algoritmos de busca aplicados em navegação de caminhos. O sistema foi desenvolvido utilizando Python com foco na simulação de movimentação em grids hexagonais, permitindo calcular o melhor trajeto entre diferentes pontos do mapa através de algoritmos básicos de busca e análise de rotas.",
       "techStack": [
         "Python",
-        "Pathfinding",
-        "Artificial Intelligence"
+        "Algoritmos de Busca",
+        "Inteligência Artificial"
       ],
       "category": "development",
       "image": "/src/assets/images/project_ultron.jpg",
       "demoUrl": "#",
       "githubUrl": "https://github.com/Lucas-RCS/Project_Ultron",
-      "featured": false,
+      "featured": true,
       "metrics": [
         "Simulação de algoritmos de busca em grids hexagonais",
         "Cálculo inteligente de rotas entre múltiplos pontos",
