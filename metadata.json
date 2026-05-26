@@ -1,6 +1,15 @@
 {
   "name": "Lucas Ribeiro Portfolio",
-  "description": "Futuristic cyberpunk portfolio of Lucas Ribeiro, Front-end Developer & UI/UX Designer.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "description": "Portfolio of Lucas Ribeiro, Front-end Developer & UI/UX Designer.",
+  "keywords": [
+    "Lucas Ribeiro",
+    "Portfolio",
+    "Front-end Developer",
+    "UI/UX Designer",
+    "Web Development",
+    "React",
+    "JavaScript",
+    "CSS",
+    "HTML"
+  ]
 }
