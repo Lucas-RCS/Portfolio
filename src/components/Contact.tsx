@@ -119,7 +119,7 @@ export default function Contact({ lang }: ContactProps) {
           </div>
           {/* Email Card */}
           <a
-            href="mailto:contato@lucasribeiro.dev"
+            href="mailto:lucasribeirosilva.dev@gmail.com"
             className="p-5 rounded-2xl glass-card block cursor-pointer text-left"
           >
             <Mail className="w-5 h-5 text-brand mb-3" />

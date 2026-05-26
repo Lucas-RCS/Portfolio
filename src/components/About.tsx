@@ -115,7 +115,7 @@ export default function About({ lang }: AboutProps) {
               <div className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-brand" />
                 <a
-                  href="mailto:contato@lucasribeiro.dev"
+                  href="mailto:lucasribeirosilva.dev@gmail.com"
                   className="hover:text-brand transition-colors"
                 >
                   lucasribeirosilva.dev@gmail.com

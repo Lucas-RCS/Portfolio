@@ -881,7 +881,7 @@ export default function AdminPanel({
                           type="text"
                           value={demoUrl}
                           onChange={(e) => setDemoUrl(e.target.value)}
-                          placeholder="e.g. https://demo.lucasribeiro.dev"
+                          placeholder="e.g. https://demo.lucasribeiro.dev.br"
                           className="w-full bg-black/40 border border-white/10 rounded-xl px-3 py-2 text-xs md:text-sm text-white focus:outline-none focus:border-brand font-mono"
                         />
                       </div>
