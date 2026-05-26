@@ -9,7 +9,7 @@ import {
   ExternalLink,
 } from "lucide-react";
 
-import { OctaSystem } from "../assets/images/icons/Icons";
+import { OctaSystem } from "../assets/icons/Icons";
 import { SERVICES_EN, SERVICES_PT } from "../data";
 
 interface ServicesProps {

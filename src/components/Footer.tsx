@@ -139,7 +139,7 @@ export default function Footer({ lang, onAdminOpen }: FooterProps) {
                 href="#services"
                 className="hover:text-brand transition-colors"
               >
-                UI/UX Design
+                {lang === "EN" ? "Development" : "Desenvolvimento Web"}
               </a>
             </li>
             <li>
@@ -147,7 +147,7 @@ export default function Footer({ lang, onAdminOpen }: FooterProps) {
                 href="#services"
                 className="hover:text-brand transition-colors"
               >
-                {lang === "EN" ? "Development" : "Desenvolvimento Web"}
+                UI/UX Design
               </a>
             </li>
             <li>

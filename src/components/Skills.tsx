@@ -21,7 +21,7 @@ import {
   Github,
   ClickUp,
   Default,
-} from "../assets/images/icons/Icons";
+} from "../assets/icons/Icons";
 
 import { SKILLS } from "../data";
 
