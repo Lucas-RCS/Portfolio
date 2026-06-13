@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { Mail, MapPin, Clock, Send, CheckCircle } from "lucide-react";
 import { TRANSLATIONS } from "../data";
-import emailjs from "@emailjs/browser";
 
 interface ContactProps {
   lang: "EN" | "PT";
@@ -61,35 +60,29 @@ export default function Contact({ lang }: ContactProps) {
 
     setIsSending(true);
 
-    emailjs
-      .send(
-        import.meta.env.VITE_EMAILJS_SERVICE_ID,
-        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
-        {
-          from_name: formData.name,
-          from_email: formData.email,
-          message: formData.message,
-          to_email: "lucasribeirosilva.dev@gmail.com",
-        },
-        import.meta.env.VITE_EMAILJS_PUBLIC_KEY,
-      )
-      .then(() => {
-        setIsSending(false);
-        setSentSuccess(true);
-        setFormData({ name: "", email: "", message: "" });
-        setTimeout(() => setSentSuccess(false), 8000);
-      })
-      .catch((error) => {
-        console.error("Erro ao enviar email:", error);
-        setIsSending(false);
-        setErrors({
-          ...errors,
-          message:
-            lang === "EN"
-              ? "Failed to send. Try again later."
-              : "Falha ao enviar. Tente novamente mais tarde.",
-        });
-      });
+    setIsSending(false);
+    setSentSuccess(true);
+    setFormData({ name: "", email: "", message: "" });
+    setTimeout(() => setSentSuccess(false), 8000);
+
+    // EnviarEmail
+    //   .then(() => {
+    //     setIsSending(false);
+    //     setSentSuccess(true);
+    //     setFormData({ name: "", email: "", message: "" });
+    //     setTimeout(() => setSentSuccess(false), 8000);
+    //   })
+    //   .catch((error) => {
+    //     console.error("Erro ao enviar email:", error);
+    //     setIsSending(false);
+    //     setErrors({
+    //       ...errors,
+    //       message:
+    //         lang === "EN"
+    //           ? "Failed to send. Try again later."
+    //           : "Falha ao enviar. Tente novamente mais tarde.",
+    //     });
+    //   });
   };
 
   return (
