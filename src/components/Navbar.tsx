@@ -14,7 +14,6 @@ interface NavbarProps {
   lang: "EN" | "PT";
   setLang: (l: "EN" | "PT") => void;
   activeSection: string;
-  onAdminOpen: () => void;
 }
 
 export default function Navbar({ lang, setLang, activeSection }: NavbarProps) {
@@ -70,13 +69,6 @@ export default function Navbar({ lang, setLang, activeSection }: NavbarProps) {
           >
             EN
           </button>
-          {/* <button 
-            onClick={onAdminOpen}
-            className="p-1 -mr-1 hover:text-brand text-gray-400 hover:scale-105 transition-all cursor-pointer flex items-center"
-            title={lang === 'EN' ? 'Admin Gateway' : 'Portal do Administrador'}
-          >
-            <Lock className="w-3.5 h-3.5 text-brand/80 hover:text-brand" />
-          </button> */}
         </div>
       </div>
 

@@ -3,10 +3,9 @@ import logo from "../assets/logos/Logo-Fill-Primary.svg";
 
 interface FooterProps {
   lang: "EN" | "PT";
-  onAdminOpen: () => void;
 }
 
-export default function Footer({ lang, onAdminOpen }: FooterProps) {
+export default function Footer({ lang }: FooterProps) {
   const currentYear = new Date().getFullYear();
 
   const handleScrollTop = () => {

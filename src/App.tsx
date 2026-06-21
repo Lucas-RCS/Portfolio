@@ -8,60 +8,28 @@ import Projects from "./components/Projects";
 import Timeline from "./components/Timeline";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
-import AdminPanel from "./components/AdminPanel";
-import { PROJECTS_EN, PROJECTS_PT } from "./data";
 import { Project } from "./types";
 
 export default function App() {
   const [lang, setLang] = useState<"EN" | "PT">("PT");
   const [activeSection, setActiveSection] = useState("hero");
-  const [currentPath, setCurrentPath] = useState(window.location.pathname);
 
-  // Initialize dynamic project states with localStorage fallback
-  const [projectsEN, setProjectsEN] = useState<Project[]>(() => {
-    const stored = localStorage.getItem("lucas_projects_en");
-    return stored ? JSON.parse(stored) : PROJECTS_EN;
-  });
+  const [projectsEN, setProjectsEN] = useState<Project[]>([]);
+  const [projectsPT, setProjectsPT] = useState<Project[]>([]);
 
-  const [projectsPT, setProjectsPT] = useState<Project[]>(() => {
-    const stored = localStorage.getItem("lucas_projects_pt");
-    return stored ? JSON.parse(stored) : PROJECTS_PT;
-  });
-
-  // Load from Express storage database on server-side
+  // Load projects from static JSON file (generated at build time)
   useEffect(() => {
-    const fetchProjects = async () => {
-      try {
-        const response = await fetch("/api/projects");
-        if (response.ok) {
-          const data = await response.json();
-          if (data.projectsEN && Array.isArray(data.projectsEN)) {
-            setProjectsEN(data.projectsEN);
-          }
-          if (data.projectsPT && Array.isArray(data.projectsPT)) {
-            setProjectsPT(data.projectsPT);
-          }
-        }
-      } catch (err) {
-        console.error("Failed to load projects from internal DB:", err);
-      }
-    };
-    fetchProjects();
-  }, []);
-
-  // Listen for navigation state transitions (history back/forward)
-  useEffect(() => {
-    const handleLocationChange = () => {
-      setCurrentPath(window.location.pathname);
-    };
-    window.addEventListener("popstate", handleLocationChange);
-    return () => window.removeEventListener("popstate", handleLocationChange);
+    fetch("/projects.json")
+      .then((res) => res.json())
+      .then((data) => {
+        if (Array.isArray(data.projectsEN)) setProjectsEN(data.projectsEN);
+        if (Array.isArray(data.projectsPT)) setProjectsPT(data.projectsPT);
+      })
+      .catch((err) => console.error("Failed to load projects:", err));
   }, []);
 
   // Interactive Intersection Observer to update Navbar as user scrolls
   useEffect(() => {
-    if (currentPath === "/admin") return; // Skip scroll observes if on admin console
-
     const sections = [
       "hero",
       "about",
@@ -96,7 +64,7 @@ export default function App() {
         if (el) observer.unobserve(el);
       });
     };
-  }, [currentPath]);
+  }, []);
 
   const handleScrollToSection = (id: string) => {
     const el = document.getElementById(id);
@@ -104,24 +72,6 @@ export default function App() {
       el.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   };
-
-  const navigateToAdmin = () => {
-    window.history.pushState({}, "", "/admin");
-    setCurrentPath("/admin");
-  };
-
-  // Render standalone project management console page
-  if (currentPath === "/admin") {
-    return (
-      <AdminPanel
-        lang={lang}
-        projectsEN={projectsEN}
-        projectsPT={projectsPT}
-        setProjectsEN={setProjectsEN}
-        setProjectsPT={setProjectsPT}
-      />
-    );
-  }
 
   return (
     <div className="min-h-screen bg-[#222222] text-[#e2e2e5] relative selection:bg-brand/30 selection:text-white">
@@ -136,7 +86,6 @@ export default function App() {
         lang={lang}
         setLang={setLang}
         activeSection={activeSection}
-        onAdminOpen={navigateToAdmin}
       />
 
       {/* Main Presentation Layout Content */}
@@ -163,7 +112,7 @@ export default function App() {
         <Contact lang={lang} />
       </main>
 
-      <Footer lang={lang} onAdminOpen={navigateToAdmin} />
+      <Footer lang={lang} />
     </div>
   );
 }
