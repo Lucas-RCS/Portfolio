@@ -17,16 +17,22 @@ export default function App() {
   const [projectsEN, setProjectsEN] = useState<Project[]>([]);
   const [projectsPT, setProjectsPT] = useState<Project[]>([]);
 
+  const projectsVersion = import.meta.env.VITE_PROJECTS_VERSION?.trim();
+
+  const projectsUrl = projectsVersion
+    ? `/projects.json?v=${encodeURIComponent(projectsVersion)}`
+    : "/projects.json";
+
   // Load projects from static JSON file (generated at build time)
   useEffect(() => {
-    fetch("/projects.json")
+    fetch(projectsUrl, { cache: "no-cache" })
       .then((res) => res.json())
       .then((data) => {
         if (Array.isArray(data.projectsEN)) setProjectsEN(data.projectsEN);
         if (Array.isArray(data.projectsPT)) setProjectsPT(data.projectsPT);
       })
       .catch((err) => console.error("Failed to load projects:", err));
-  }, []);
+  }, [projectsUrl]);
 
   // Interactive Intersection Observer to update Navbar as user scrolls
   useEffect(() => {
@@ -82,11 +88,7 @@ export default function App() {
       </div>
 
       {/* Language toggle and floating Navbars */}
-      <Navbar
-        lang={lang}
-        setLang={setLang}
-        activeSection={activeSection}
-      />
+      <Navbar lang={lang} setLang={setLang} activeSection={activeSection} />
 
       {/* Main Presentation Layout Content */}
       <main className="relative z-10 space-y-20">
