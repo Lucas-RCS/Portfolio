@@ -1,6 +1,30 @@
 {
   "projectsEN": [
     {
+      "id": "pokedex",
+      "title": "Pokédex",
+      "subtitle": "Web Application",
+      "description": "Modern Pokédex web application built with Vite, TypeScript, and Tailwind CSS, integrating with the PokéAPI to provide real-time Pokémon data through a fast and responsive user experience.",
+      "longDescription": "Pokédex is a study-focused project developed to explore RESTful API integration, dynamic data loading, and frontend performance optimization. Built with Vite, TypeScript, and Tailwind CSS, the application consumes data directly from the PokéAPI, allowing users to browse Pokémon, view detailed information, search by name, and experience smooth navigation through optimized loading states and responsive design principles.",
+      "techStack": [
+        "Vite",
+        "TypeScript",
+        "Tailwind CSS",
+        "PokéAPI",
+        "REST API"
+      ],
+      "category": "development",
+      "image": "/src/assets/images/pokedex.jpg",
+      "demoUrl": "https://pokedex.lucasribeiro.dev.br/",
+      "githubUrl": "https://github.com/Lucas-RCS/pokedex",
+      "featured": true,
+      "metrics": [
+        "Integration with PokéAPI through RESTful requests",
+        "Dynamic loading and optimized data fetching",
+        "Responsive and fluid user experience across devices"
+      ]
+    },
+    {
       "id": "solutionpets",
       "title": "Solution Pets",
       "subtitle": "Mobile App & IoT",
@@ -31,13 +55,7 @@
       "subtitle": "Desktop Social Platform",
       "description": "Desktop social platform developed for developers to share ideas, interact, and simulate a collaborative social environment without the use of traditional databases.",
       "longDescription": "Include was an academic project focused on creating a social network experience for developers using a desktop-based architecture. The application was built with React and TypeScript, while Electron was used to generate the desktop application environment. Due to academic restrictions, no traditional database could be used, leading to the development of a temporary in-memory data management system through a C# API responsible for handling application data during runtime.",
-      "techStack": [
-        "React",
-        "TypeScript",
-        "Electron",
-        "C#",
-        "REST API"
-      ],
+      "techStack": ["React", "TypeScript", "Electron", "C#", "REST API"],
       "category": "development",
       "image": "/src/assets/images/include.jpg",
       "demoUrl": "#",
@@ -55,11 +73,7 @@
       "subtitle": "Artificial Intelligence Project",
       "description": "Academic project developed to study search algorithms using hexagonal grids for intelligent route calculation.",
       "longDescription": "Project Ultron v1 was an academic project focused on studying Artificial Intelligence and search algorithms applied to path navigation. The system was developed using Python with a focus on simulating movement within hexagonal grids, allowing the calculation of the best route between different map points through basic pathfinding algorithms and route analysis.",
-      "techStack": [
-        "Python",
-        "Pathfinding",
-        "Artificial Intelligence"
-      ],
+      "techStack": ["Python", "Pathfinding", "Artificial Intelligence"],
       "category": "development",
       "image": "/src/assets/images/project_ultron.jpg",
       "demoUrl": "#",
@@ -77,12 +91,7 @@
       "subtitle": "UI/UX Design Concept",
       "description": "Healthcare-focused interface concept combining news, educational content, and modern digital experiences into a single platform.",
       "longDescription": "A conceptual UI/UX project focused on creating a modern digital experience for the healthcare industry. The project consisted of an institutional landing page designed with both informational and educational purposes, including a blog section for medical news and updates, as well as a dedicated digital university area containing study and learning materials. The main focus was building a clean, accessible, and intuitive user experience.",
-      "techStack": [
-        "Figma",
-        "UI Design",
-        "UX Design",
-        "Prototyping"
-      ],
+      "techStack": ["Figma", "UI Design", "UX Design", "Prototyping"],
       "category": "uiux",
       "image": "/src/assets/images/landing_page.jpg",
       "demoUrl": "https://www.figma.com/design/YTGCkhJcrLJx7CYSjdst0A/Landing-Page-Health?node-id=0-1&t=4siivtzGc6isobMB-1",
@@ -169,6 +178,30 @@
   ],
   "projectsPT": [
     {
+      "id": "pokedex",
+      "title": "Pokédex",
+      "subtitle": "Aplicação Web",
+      "description": "Aplicação web moderna de Pokédex desenvolvida com Vite, TypeScript e Tailwind CSS, integrada à PokéAPI para fornecer informações dos Pokémon em tempo real com uma experiência rápida e responsiva.",
+      "longDescription": "Pokédex é um projeto focado em estudos de integração com APIs RESTful, carregamento dinâmico de dados e otimização de desempenho no frontend. Desenvolvida utilizando Vite, TypeScript e Tailwind CSS, a aplicação consome dados diretamente da PokéAPI, permitindo pesquisar Pokémon, visualizar informações detalhadas, explorar diferentes espécies e navegar por uma interface fluida, responsiva e otimizada para carregamento eficiente.",
+      "techStack": [
+        "Vite",
+        "TypeScript",
+        "Tailwind CSS",
+        "PokéAPI",
+        "REST API"
+      ],
+      "category": "development",
+      "image": "/src/assets/images/pokedex.jpg",
+      "demoUrl": "https://pokedex.lucasribeiro.dev.br/",
+      "githubUrl": "https://github.com/Lucas-RCS/pokedex",
+      "featured": true,
+      "metrics": [
+        "Integração com a PokéAPI utilizando requisições RESTful",
+        "Carregamento dinâmico e otimizado de informações",
+        "Experiência fluida e responsiva em diferentes dispositivos"
+      ]
+    },
+    {
       "id": "solutionpets",
       "title": "Solution Pets",
       "subtitle": "Aplicativo Mobile & IoT",
@@ -199,13 +232,7 @@
       "subtitle": "Plataforma Social Desktop",
       "description": "Plataforma social desktop desenvolvida para desenvolvedores compartilharem ideias, interagirem e simularem um ambiente colaborativo sem a utilização de bancos de dados tradicionais.",
       "longDescription": "Include foi um projeto acadêmico focado na criação de uma experiência de rede social voltada para desenvolvedores utilizando uma arquitetura desktop. A aplicação foi desenvolvida com React e TypeScript, enquanto o Electron foi utilizado para gerar o ambiente executável desktop. Devido às restrições acadêmicas do projeto, não era permitido o uso de bancos de dados tradicionais, levando ao desenvolvimento de um sistema temporário de persistência em memória através de uma API em C# responsável pelo gerenciamento dos dados durante a execução da aplicação.",
-      "techStack": [
-        "React",
-        "TypeScript",
-        "Electron",
-        "C#",
-        "REST API"
-      ],
+      "techStack": ["React", "TypeScript", "Electron", "C#", "REST API"],
       "category": "development",
       "image": "/src/assets/images/include.jpg",
       "demoUrl": "#",
@@ -223,11 +250,7 @@
       "subtitle": "Projeto de Inteligência Artificial",
       "description": "Projeto acadêmico desenvolvido para estudo de algoritmos de busca utilizando grids hexagonais para cálculo inteligente de rotas.",
       "longDescription": "Projeto Ultron v1 foi um projeto acadêmico voltado ao estudo de Inteligência Artificial e algoritmos de busca aplicados em navegação de caminhos. O sistema foi desenvolvido utilizando Python com foco na simulação de movimentação em grids hexagonais, permitindo calcular o melhor trajeto entre diferentes pontos do mapa através de algoritmos básicos de busca e análise de rotas.",
-      "techStack": [
-        "Python",
-        "Algoritmos de Busca",
-        "Inteligência Artificial"
-      ],
+      "techStack": ["Python", "Algoritmos de Busca", "Inteligência Artificial"],
       "category": "development",
       "image": "/src/assets/images/project_ultron.jpg",
       "demoUrl": "#",
@@ -245,12 +268,7 @@
       "subtitle": "UI/UX Design Concept",
       "description": "Conceito de interface voltado para a área da saúde, unificando notícias, conteúdos educacionais e experiência digital moderna em uma única plataforma.",
       "longDescription": "Um projeto conceitual de UI/UX desenvolvido com foco na criação de uma experiência digital moderna para o setor da saúde. O projeto consistia em uma landing page institucional com proposta informativa e educacional, incluindo uma área de blog para notícias e atualizações da área médica, além de uma seção dedicada a uma universidade digital com conteúdos voltados para estudo e aprendizado. O foco principal foi a construção de uma interface limpa, acessível e intuitiva.",
-      "techStack": [
-        "Figma",
-        "UI Design",
-        "UX Design",
-        "Prototyping"
-      ],
+      "techStack": ["Figma", "UI Design", "UX Design", "Prototyping"],
       "category": "uiux",
       "image": "/src/assets/images/landing_page.jpg",
       "demoUrl": "https://www.figma.com/design/YTGCkhJcrLJx7CYSjdst0A/Landing-Page-Health?node-id=0-1&t=4siivtzGc6isobMB-1",
