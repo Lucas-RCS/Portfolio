@@ -132,17 +132,6 @@ export default function Skills({ lang }: SkillsProps) {
           );
         })}
       </div>
-
-      <div className="mt-12 flex justify-center">
-        <div className="inline-flex items-center gap-2 text-xs font-mono text-gray-500">
-          <Flame className="w-3.5 h-3.5 text-brand" />
-          <span>
-            {lang === "EN"
-              ? "Regularly refining full-stack ecosystems"
-              : "Sempre refinando ecossistemas e padrões modernos"}
-          </span>
-        </div>
-      </div>
     </section>
   );
 }

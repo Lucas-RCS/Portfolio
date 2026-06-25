@@ -82,7 +82,7 @@ export default function Hero({ lang, onViewProjects, onContact }: HeroProps) {
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
     >
-      <div className="w-full relative glass-panel rounded-[2rem] p-6 sm:p-8 md:p-20 overflow-hidden flex flex-col lg:flex-row items-center gap-12 lg:gap-8 neon-shadow">
+      <div className="w-full relative glass-panel rounded-[2rem] p-6 sm:p-8 md:p-20 overflow-hidden flex flex-col lg:flex-row items-center gap-12 lg:gap-8">
         {/* Futuristic Background Scanning Lines & Lights */}
         <div
           className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-brand to-transparent opacity-80 animate-scanline"
