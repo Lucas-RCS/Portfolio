@@ -85,7 +85,7 @@ export default function Hero({ lang, onViewProjects, onContact }: HeroProps) {
       <div className="w-full relative glass-panel rounded-[2rem] p-6 sm:p-8 md:p-20 overflow-hidden flex flex-col lg:flex-row items-center gap-12 lg:gap-8">
         {/* Futuristic Background Scanning Lines & Lights */}
         <div
-          className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-brand to-transparent opacity-80 animate-scanline"
+          className="absolute top-0 left-0 w-full h-[0.1rem] bg-gradient-to-r from-transparent via-brand to-transparent opacity-80 animate-scanline"
           style={{ animationDuration: "4s" }}
         />
         <div className="absolute -top-40 -left-40 w-80 h-80 bg-brand/10 rounded-full filter blur-[100px] pointer-events-none" />
