@@ -1,6 +1,13 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
-import { ArrowUpRight, Github, ExternalLink, X, Flame } from "lucide-react";
+import {
+  ArrowUpRight,
+  Github,
+  ExternalLink,
+  X,
+  Flame,
+  Figma,
+} from "lucide-react";
 import { TRANSLATIONS } from "../data";
 import { Project } from "../types";
 
@@ -164,7 +171,9 @@ export default function Projects({ lang, projects }: ProjectsProps) {
                         className="text-gray-400 hover:text-white text-xs font-medium font-display flex items-center gap-1 transition-colors"
                       >
                         <ExternalLink className="w-3.5 h-3.5" />
-                        <span>Demo</span>
+                        <span>
+                          {lang === "EN" ? "Open Project" : "Acessar Projeto"}
+                        </span>
                       </a>
                     )}
                   </div>
@@ -296,6 +305,18 @@ export default function Projects({ lang, projects }: ProjectsProps) {
                         >
                           <Github className="w-3.5 h-3.5" />
                           <span>Code Source</span>
+                        </a>
+                      )}
+                    {selectedProject.figmaUrl &&
+                      selectedProject.figmaUrl !== "#" && (
+                        <a
+                          href={selectedProject.figmaUrl}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="cursor-pointer bg-transparent text-white hover:bg-white/5 border border-white/10 hover:border-brand/40 text-xs font-semibold px-5 py-2.5 rounded-full flex items-center gap-1.5 font-display transition-colors"
+                        >
+                          <Figma className="w-3.5 h-3.5" />
+                          <span>Figma Design</span>
                         </a>
                       )}
                   </div>

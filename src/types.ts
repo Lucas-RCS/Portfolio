@@ -9,6 +9,7 @@ export interface Project {
   image: string;
   demoUrl: string;
   githubUrl: string;
+  figmaUrl: string;
   featured: boolean;
   metrics?: string[];
 }

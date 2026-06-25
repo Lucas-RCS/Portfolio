@@ -1,6 +1,31 @@
 {
   "projectsEN": [
     {
+      "id": "octasystem-brand",
+      "title": "OctaSystem",
+      "subtitle": "Brand Identity & UI/UX Design",
+      "description": "Visual identity and interface design project developed for OctaSystem.",
+      "longDescription": "OctaSystem is a technology company focused on developing tailored digital solutions for businesses. For this project, I was responsible for creating the visual identity, design system, and high-fidelity prototypes in Figma, establishing a modern and scalable brand presence aligned with the company's services, including ERPs, web applications, APIs, integrations, and mobile solutions.",
+      "techStack": [
+        "Figma",
+        "UI Design",
+        "UX Design",
+        "Brand Identity",
+        "Design System"
+      ],
+      "category": "uiux",
+      "image": "/src/assets/images/octasystem.jpg",
+      "demoUrl": "https://octasystem.com.br/",
+      "githubUrl": "#",
+      "figmaUrl": "https://www.figma.com/design/XORPYWGrxAWyHbe9ixwC6h/OctaSystem-Design-System?node-id=1-2&t=tMjrRuZimnaoyjvt-1",
+      "featured": true,
+      "metrics": [
+        "Complete visual identity creation",
+        "Design system and UI components",
+        "High-fidelity prototypes in Figma"
+      ]
+    },
+    {
       "id": "pokedex",
       "title": "Pokédex",
       "subtitle": "Web Application",
@@ -41,7 +66,7 @@
       "category": "development",
       "image": "/src/assets/images/soluction_pets.jpg",
       "demoUrl": "#",
-      "githubUrl": "https://github.com/Lucas-RCS/Solution Pets",
+      "githubUrl": "https://github.com/Lucas-RCS/SolutionPets",
       "featured": true,
       "metrics": [
         "Full integration between mobile application and IoT hardware",
@@ -94,7 +119,8 @@
       "techStack": ["Figma", "UI Design", "UX Design", "Prototyping"],
       "category": "uiux",
       "image": "/src/assets/images/landing_page.jpg",
-      "demoUrl": "https://www.figma.com/design/YTGCkhJcrLJx7CYSjdst0A/Landing-Page-Health?node-id=0-1&t=4siivtzGc6isobMB-1",
+      "demoUrl": "",
+      "figmaUrl": "https://www.figma.com/design/YTGCkhJcrLJx7CYSjdst0A/Landing-Page-Health?node-id=0-1&t=4siivtzGc6isobMB-1",
       "githubUrl": "#",
       "featured": true,
       "metrics": [
@@ -118,7 +144,8 @@
       ],
       "category": "uiux",
       "image": "/src/assets/images/erpmed_app.jpg",
-      "demoUrl": "https://www.figma.com/design/L2caE0tIHBXt2kno939XJM/ERPMed-App?node-id=139-719&t=cOFta6lnSSyBOSP6-1",
+      "demoUrl": "",
+      "figmaUrl": "https://www.figma.com/design/L2caE0tIHBXt2kno939XJM/ERPMed-App?node-id=139-719&t=cOFta6lnSSyBOSP6-1",
       "githubUrl": "#",
       "featured": true,
       "metrics": [
@@ -142,7 +169,8 @@
       ],
       "category": "uiux",
       "image": "/src/assets/images/drivers.jpg",
-      "demoUrl": "https://www.figma.com/design/Czg5x9DkDvZX9SqSdp6Q9U/Mobile-Web-Drivers?node-id=108-80&t=L5vYP6GrBLCrfZMF-1",
+      "demoUrl": "",
+      "figmaUrl": "https://www.figma.com/design/Czg5x9DkDvZX9SqSdp6Q9U/Mobile-Web-Drivers?node-id=108-80&t=L5vYP6GrBLCrfZMF-1",
       "githubUrl": "#",
       "featured": true,
       "metrics": [
@@ -166,7 +194,8 @@
       ],
       "category": "uiux",
       "image": "/src/assets/images/bookstore.jpg",
-      "demoUrl": "https://www.figma.com/design/wkYik4ltkL1IbXF0wg7DEq/BookStore?node-id=2-4&t=3V93WDdSVnB96CgE-1",
+      "demoUrl": "",
+      "figmaUrl": "https://www.figma.com/design/wkYik4ltkL1IbXF0wg7DEq/BookStore?node-id=2-4&t=3V93WDdSVnB96CgE-1",
       "githubUrl": "#",
       "featured": true,
       "metrics": [
@@ -177,6 +206,31 @@
     }
   ],
   "projectsPT": [
+    {
+      "id": "octasystem-brand",
+      "title": "OctaSystem",
+      "subtitle": "Identidade Visual & UI/UX Design",
+      "description": "Projeto de identidade visual e design de interfaces desenvolvido para a OctaSystem.",
+      "longDescription": "A OctaSystem é uma empresa focada no desenvolvimento de soluções tecnológicas personalizadas para empresas. Neste projeto fui responsável pela criação da identidade visual, design system e protótipos de alta fidelidade no Figma, construindo uma presença moderna e escalável alinhada aos serviços da empresa, incluindo ERPs, aplicações web, APIs, integrações e soluções mobile.",
+      "techStack": [
+        "Figma",
+        "UI Design",
+        "UX Design",
+        "Identidade Visual",
+        "Design System"
+      ],
+      "category": "uiux",
+      "image": "/src/assets/images/octasystem.jpg",
+      "demoUrl": "https://octasystem.com.br/",
+      "githubUrl": "",
+      "figmaUrl": "https://www.figma.com/design/XORPYWGrxAWyHbe9ixwC6h/OctaSystem-Design-System?node-id=1-2&t=tMjrRuZimnaoyjvt-1",
+      "featured": true,
+      "metrics": [
+        "Criação completa da identidade visual",
+        "Design System e componentes de interface",
+        "Protótipos de alta fidelidade no Figma"
+      ]
+    },
     {
       "id": "pokedex",
       "title": "Pokédex",
@@ -218,7 +272,7 @@
       "category": "development",
       "image": "/src/assets/images/soluction_pets.jpg",
       "demoUrl": "#",
-      "githubUrl": "https://github.com/Lucas-RCS/Solution Pets",
+      "githubUrl": "https://github.com/Lucas-RCS/SolutionPets",
       "featured": true,
       "metrics": [
         "Integração completa entre app mobile e hardware IoT",
@@ -271,7 +325,8 @@
       "techStack": ["Figma", "UI Design", "UX Design", "Prototyping"],
       "category": "uiux",
       "image": "/src/assets/images/landing_page.jpg",
-      "demoUrl": "https://www.figma.com/design/YTGCkhJcrLJx7CYSjdst0A/Landing-Page-Health?node-id=0-1&t=4siivtzGc6isobMB-1",
+      "demoUrl": "",
+      "figmaUrl": "https://www.figma.com/design/YTGCkhJcrLJx7CYSjdst0A/Landing-Page-Health?node-id=0-1&t=4siivtzGc6isobMB-1",
       "githubUrl": "#",
       "featured": true,
       "metrics": [
@@ -295,7 +350,8 @@
       ],
       "category": "uiux",
       "image": "/src/assets/images/erpmed_app.jpg",
-      "demoUrl": "https://www.figma.com/design/L2caE0tIHBXt2kno939XJM/ERPMed-App?node-id=139-719&t=cOFta6lnSSyBOSP6-1",
+      "demoUrl": "",
+      "figmaUrl": "https://www.figma.com/design/L2caE0tIHBXt2kno939XJM/ERPMed-App?node-id=139-719&t=cOFta6lnSSyBOSP6-1",
       "githubUrl": "#",
       "featured": true,
       "metrics": [
@@ -319,7 +375,8 @@
       ],
       "category": "uiux",
       "image": "/src/assets/images/drivers.jpg",
-      "demoUrl": "https://www.figma.com/design/Czg5x9DkDvZX9SqSdp6Q9U/Mobile-Web-Drivers?node-id=108-80&t=L5vYP6GrBLCrfZMF-1",
+      "demoUrl": "",
+      "figmaUrl": "https://www.figma.com/design/Czg5x9DkDvZX9SqSdp6Q9U/Mobile-Web-Drivers?node-id=108-80&t=L5vYP6GrBLCrfZMF-1",
       "githubUrl": "#",
       "featured": true,
       "metrics": [
@@ -343,7 +400,8 @@
       ],
       "category": "uiux",
       "image": "/src/assets/images/bookstore.jpg",
-      "demoUrl": "https://www.figma.com/design/wkYik4ltkL1IbXF0wg7DEq/BookStore?node-id=2-4&t=3V93WDdSVnB96CgE-1",
+      "demoUrl": "",
+      "figmaUrl": "https://www.figma.com/design/wkYik4ltkL1IbXF0wg7DEq/BookStore?node-id=2-4&t=3V93WDdSVnB96CgE-1",
       "githubUrl": "#",
       "featured": true,
       "metrics": [

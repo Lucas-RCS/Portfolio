@@ -280,7 +280,7 @@ export const TRANSLATIONS = {
       filterApps: "Apps",
       filterUIUX: "UI/UX",
       filterDevelopment: "Development",
-      detailsLabel: "View details",
+      detailsLabel: "View Details",
       visitLabel: "Launch app",
     },
     process: {
@@ -359,7 +359,7 @@ export const TRANSLATIONS = {
       filterApps: "Aplicações",
       filterUIUX: "UI/UX",
       filterDevelopment: "Desenvolvimento",
-      detailsLabel: "Ver projeto",
+      detailsLabel: "Saiba mais",
       visitLabel: "Acessar projeto",
     },
     process: {
