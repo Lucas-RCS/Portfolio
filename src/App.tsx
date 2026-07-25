@@ -17,11 +17,7 @@ export default function App() {
   const [projectsEN, setProjectsEN] = useState<Project[]>([]);
   const [projectsPT, setProjectsPT] = useState<Project[]>([]);
 
-  const projectsVersion = import.meta.env.VITE_PROJECTS_VERSION?.trim();
-
-  const projectsUrl = projectsVersion
-    ? `/projects.json?v=${encodeURIComponent(projectsVersion)}`
-    : "/projects.json";
+  const projectsUrl = "/projects.json";
 
   // Load projects from static JSON file (generated at build time)
   useEffect(() => {
