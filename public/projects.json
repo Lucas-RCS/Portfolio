@@ -1,6 +1,32 @@
 {
   "projectsEN": [
     {
+      "id": "traveler",
+      "title": "Traveler",
+      "subtitle": "Interactive RPG Map Editor",
+      "description": "Interactive web application for creating, editing, and managing tabletop RPG campaign maps, featuring travel simulation, route planning, and campaign management.",
+      "longDescription": "Traveler is a web application designed for tabletop RPG game masters to build and manage interactive campaign maps. Users can create regions, points of interest, and travel routes, organize map layers, plan caravan journeys, simulate resource consumption, and export complete campaigns. The project focuses on delivering an intuitive editing experience with smooth interactions and modern UI design.",
+      "techStack": [
+        "React 19",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Motion",
+        "Lucide React",
+        "Moment.js"
+      ],
+      "category": "development",
+      "image": "/src/assets/images/traveler.jpg",
+      "demoUrl": "https://traveler.lucasribeiro.dev.br/",
+      "githubUrl": "https://github.com/Lucas-RCS/Traveler",
+      "featured": true,
+      "metrics": [
+        "Interactive campaign map editor",
+        "Travel planner with caravan simulation",
+        "Export and import campaigns in multiple formats"
+      ]
+    },
+    {
       "id": "octasystem-brand",
       "title": "OctaSystem",
       "subtitle": "Brand Identity & UI/UX Design",
@@ -47,6 +73,31 @@
         "Integration with PokéAPI through RESTful requests",
         "Dynamic loading and optimized data fetching",
         "Responsive and fluid user experience across devices"
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Portfolio",
+      "subtitle": "Developer Portfolio",
+      "description": "Modern developer portfolio showcasing projects, technical skills, and professional experience through a fast, multilingual, and responsive web application.",
+      "longDescription": "Portfolio is my personal website designed to showcase my projects, technical expertise, and professional journey. Built with React, TypeScript, and Vite, it features bilingual support (English and Portuguese), dynamic project management via JSON, optimized asset caching, and a responsive interface focused on performance, accessibility, and user experience.",
+      "techStack": [
+        "React 19",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Motion",
+        "Lucide React"
+      ],
+      "category": "development",
+      "image": "/src/assets/images/portfolio.jpg",
+      "demoUrl": "https://lucasribeiro.dev.br",
+      "githubUrl": "https://github.com/Lucas-RCS/Portifolio-v2",
+      "featured": true,
+      "metrics": [
+        "Bilingual experience (PT/EN)",
+        "Dynamic project management via JSON",
+        "Performance-focused responsive design"
       ]
     },
     {
@@ -207,6 +258,32 @@
   ],
   "projectsPT": [
     {
+      "id": "traveler",
+      "title": "Traveler",
+      "subtitle": "Editor Interativo de Mapas para RPG",
+      "description": "Aplicação web para criação e gerenciamento de mapas de campanhas de RPG de mesa, com editor visual, planejamento de viagens e gerenciamento de campanhas.",
+      "longDescription": "Traveler é uma aplicação web desenvolvida para mestres de RPG criarem e administrarem mapas interativos de campanhas. A ferramenta permite desenhar regiões, criar pontos de interesse, conectar rotas, organizar camadas, planejar caravanas, simular viagens com consumo de recursos e exportar campanhas completas. O projeto prioriza uma experiência de edição fluida, intuitiva e moderna.",
+      "techStack": [
+        "React 19",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Motion",
+        "Lucide React",
+        "Moment.js"
+      ],
+      "category": "development",
+      "image": "/src/assets/images/traveler.jpg",
+      "demoUrl": "https://traveler.lucasribeiro.dev.br/",
+      "githubUrl": "https://github.com/Lucas-RCS/Traveler",
+      "featured": true,
+      "metrics": [
+        "Editor visual de mapas para campanhas",
+        "Planejador de viagens com simulação de caravanas",
+        "Exportação e importação de campanhas em múltiplos formatos"
+      ]
+    },
+    {
       "id": "octasystem-brand",
       "title": "OctaSystem",
       "subtitle": "Identidade Visual & UI/UX Design",
@@ -253,6 +330,31 @@
         "Integração com a PokéAPI utilizando requisições RESTful",
         "Carregamento dinâmico e otimizado de informações",
         "Experiência fluida e responsiva em diferentes dispositivos"
+      ]
+    },
+    {
+      "id": "portfolio-v2",
+      "title": "Portfolio",
+      "subtitle": "Portfólio",
+      "description": "Portfólio criado para apresentar projetos, habilidades técnicas e experiência profissional em uma aplicação web rápida, responsiva e bilíngue.",
+      "longDescription": "Portfolio é meu site pessoal desenvolvido para reunir meus principais projetos, competências técnicas e trajetória profissional. Construído com React, TypeScript e Vite, conta com suporte aos idiomas português e inglês, carregamento dinâmico de projetos via JSON, estratégia de cache para otimizar o desempenho e uma interface responsiva focada em acessibilidade e experiência do usuário.",
+      "techStack": [
+        "React 19",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "Motion",
+        "Lucide React"
+      ],
+      "category": "development",
+      "image": "/src/assets/images/portfolio.jpg",
+      "demoUrl": "https://lucasribeiro.dev.br",
+      "githubUrl": "https://github.com/Lucas-RCS/Portifolio-v2",
+      "featured": true,
+      "metrics": [
+        "Experiência bilíngue (PT/EN)",
+        "Gerenciamento dinâmico de projetos via JSON",
+        "Design responsivo com foco em performance"
       ]
     },
     {
