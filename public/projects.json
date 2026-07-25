@@ -7,7 +7,7 @@
       "description": "Interactive web application for creating, editing, and managing tabletop RPG campaign maps, featuring travel simulation, route planning, and campaign management.",
       "longDescription": "Traveler is a web application designed for tabletop RPG game masters to build and manage interactive campaign maps. Users can create regions, points of interest, and travel routes, organize map layers, plan caravan journeys, simulate resource consumption, and export complete campaigns. The project focuses on delivering an intuitive editing experience with smooth interactions and modern UI design.",
       "techStack": [
-        "React 19",
+        "React",
         "TypeScript",
         "Vite",
         "Tailwind CSS",
@@ -82,7 +82,7 @@
       "description": "Modern developer portfolio showcasing projects, technical skills, and professional experience through a fast, multilingual, and responsive web application.",
       "longDescription": "Portfolio is my personal website designed to showcase my projects, technical expertise, and professional journey. Built with React, TypeScript, and Vite, it features bilingual support (English and Portuguese), dynamic project management via JSON, optimized asset caching, and a responsive interface focused on performance, accessibility, and user experience.",
       "techStack": [
-        "React 19",
+        "React",
         "TypeScript",
         "Vite",
         "Tailwind CSS",
@@ -92,7 +92,7 @@
       "category": "development",
       "image": "/src/assets/images/portfolio.jpg",
       "demoUrl": "https://lucasribeiro.dev.br",
-      "githubUrl": "https://github.com/Lucas-RCS/Portifolio-v2",
+      "githubUrl": "https://github.com/Lucas-RCS/portfolio",
       "featured": true,
       "metrics": [
         "Bilingual experience (PT/EN)",
@@ -264,7 +264,7 @@
       "description": "Aplicação web para criação e gerenciamento de mapas de campanhas de RPG de mesa, com editor visual, planejamento de viagens e gerenciamento de campanhas.",
       "longDescription": "Traveler é uma aplicação web desenvolvida para mestres de RPG criarem e administrarem mapas interativos de campanhas. A ferramenta permite desenhar regiões, criar pontos de interesse, conectar rotas, organizar camadas, planejar caravanas, simular viagens com consumo de recursos e exportar campanhas completas. O projeto prioriza uma experiência de edição fluida, intuitiva e moderna.",
       "techStack": [
-        "React 19",
+        "React",
         "TypeScript",
         "Vite",
         "Tailwind CSS",
@@ -339,7 +339,7 @@
       "description": "Portfólio criado para apresentar projetos, habilidades técnicas e experiência profissional em uma aplicação web rápida, responsiva e bilíngue.",
       "longDescription": "Portfolio é meu site pessoal desenvolvido para reunir meus principais projetos, competências técnicas e trajetória profissional. Construído com React, TypeScript e Vite, conta com suporte aos idiomas português e inglês, carregamento dinâmico de projetos via JSON, estratégia de cache para otimizar o desempenho e uma interface responsiva focada em acessibilidade e experiência do usuário.",
       "techStack": [
-        "React 19",
+        "React",
         "TypeScript",
         "Vite",
         "Tailwind CSS",
@@ -349,7 +349,7 @@
       "category": "development",
       "image": "/src/assets/images/portfolio.jpg",
       "demoUrl": "https://lucasribeiro.dev.br",
-      "githubUrl": "https://github.com/Lucas-RCS/Portifolio-v2",
+      "githubUrl": "https://github.com/Lucas-RCS/portfolio",
       "featured": true,
       "metrics": [
         "Experiência bilíngue (PT/EN)",

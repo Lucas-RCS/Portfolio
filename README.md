@@ -1,4 +1,4 @@
-# Portifolio
+# Portfolio
 
 Portfólio pessoal desenvolvido com React, TypeScript e Vite.
 

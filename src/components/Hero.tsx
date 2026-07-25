@@ -229,7 +229,7 @@ export default function Hero({ lang, onViewProjects, onContact }: HeroProps) {
             <motion.img
               src={logo}
               alt="Lucas Ribeiro Logo"
-              className="w-36 sm:w-48 md:w-64 lg:w-72 drop-shadow-[0_0_30px_rgba(189,160,255,0.4)]"
+              className="w-36 sm:w-48 md:w-64 lg:w-84 drop-shadow-[0_0_30px_rgba(189,160,255,0.4)]"
               animate={{ y: [0, -14, 0] }}
               transition={{
                 duration: 4,
