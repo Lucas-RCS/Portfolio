@@ -9,6 +9,7 @@ import {
   Globe,
   Waypoints,
 } from "lucide-react";
+import { Github } from "lucide-react";
 
 interface NavbarProps {
   lang: "EN" | "PT";
@@ -54,6 +55,17 @@ export default function Navbar({ lang, setLang, activeSection }: NavbarProps) {
     <>
       {/* Top Language Toggle Bar (Awwwards Style) */}
       <div className="fixed top-6 right-6 z-50 flex items-center gap-3">
+        <div className="glass-panel text-xs rounded-full px-4 py-2 flex items-center gap-2.5 border border-brand/25 text-white shadow-lg pointer-events-auto">
+          <Github className="w-3.5 h-3.5 text-brand" />
+          <button
+            onClick={() =>
+              window.open("https://github.com/Lucas-RCS", "_blank")
+            }
+            className="transition-colors font-mono cursor-pointer text-gray-400 hover:text-white"
+          >
+            GitHub
+          </button>
+        </div>
         <div className="glass-panel text-xs rounded-full px-4 py-2 flex items-center gap-2.5 border border-brand/25 text-white shadow-lg pointer-events-auto">
           <Globe className="w-3.5 h-3.5 text-brand" />
           <button
