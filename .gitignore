@@ -5,6 +5,7 @@ coverage/
 .DS_Store
 *.log
 .env*
+.vscode*
 !.env.example
 .env.local
 data/projects.json

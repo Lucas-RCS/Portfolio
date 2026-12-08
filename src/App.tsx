@@ -8,9 +8,11 @@ import Projects from "./components/Projects";
 import Timeline from "./components/Timeline";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import IntroLoader from "./components/IntroLoader";
 import { Project } from "./types";
 
 export default function App() {
+  const [showIntro, setShowIntro] = useState(true);
   const [lang, setLang] = useState<"EN" | "PT">("PT");
   const [activeSection, setActiveSection] = useState("hero");
 
@@ -76,7 +78,9 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#222222] text-[#e2e2e5] relative selection:bg-brand/30 selection:text-white">
+    <>
+    {showIntro && <IntroLoader onComplete={() => setShowIntro(false)} />}
+    <div inert={showIntro} className="min-h-screen bg-[#222222] text-[#e2e2e5] relative selection:bg-brand/30 selection:text-white">
       {/* Background Cyber HUD matrix effects */}
       <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden opacity-[0.03]">
         <div className="absolute inset-x-0 top-0 h-[500px] bg-gradient-to-b from-brand to-transparent" />
@@ -112,5 +116,6 @@ export default function App() {
 
       <Footer lang={lang} />
     </div>
+    </>
   );
 }

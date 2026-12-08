@@ -4,15 +4,6 @@ Portfólio pessoal desenvolvido com React, TypeScript e Vite.
 
 - Link: [lucasribeiro.dev.br](https://lucasribeiro.dev.br)
 
-## Visao Geral
-
-Este projeto apresenta:
-
-- Landing page de portfólio com seções.
-- Suporte a dois idiomas na interface (PT e EN).
-- Carregamento dinâmico dos projetos a partir de um arquivo JSON estático.
-- Estratégia de cache para evitar conteúdo desatualizado em `projects.json` e otimizar performance dos assets.
-
 ## Tecnologias Utilizadas
 
 - React 19

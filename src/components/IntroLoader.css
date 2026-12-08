@@ -1,0 +1,79 @@
+html.intro-active {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
+
+.intro-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: #222222;
+}
+
+.intro-loader__grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(ellipse at center, rgba(169, 138, 255, 0.1), transparent 55%),
+    linear-gradient(rgba(169, 138, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(169, 138, 255, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 50px 50px, 50px 50px;
+  mask-image: radial-gradient(ellipse at center, black, transparent 80%);
+  pointer-events: none;
+}
+
+.intro-loader__content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.intro-loader__logo {
+  width: clamp(100px, 24vw, 144px);
+  height: auto;
+  filter: drop-shadow(0 0 24px rgba(169, 138, 255, 0.22));
+}
+
+.intro-loader__greeting {
+  margin: 20px 0 0;
+  color: #e2e2e5;
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 3vw, 1.25rem);
+  letter-spacing: 0.02em;
+}
+
+.intro-loader__track {
+  width: 72px;
+  height: 1px;
+  margin-top: 24px;
+  overflow: hidden;
+  background: rgba(169, 138, 255, 0.2);
+}
+
+.intro-loader__progress {
+  width: 40%;
+  height: 100%;
+  background: var(--color-brand);
+  animation: intro-progress 1.2s ease-in-out infinite;
+}
+
+@keyframes intro-progress {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(250%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-loader__progress {
+    width: 100%;
+    animation: none;
+    opacity: 0.7;
+  }
+}
